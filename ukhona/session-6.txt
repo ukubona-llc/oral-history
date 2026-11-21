@@ -1,0 +1,4193 @@
+Quick recap
+This meeting was a continuation of a series of discussions about social work theory and practice, focusing on clarifying the three main methods of social work practice: case work, group work, and community work. The participants, including Charles, Martin, and their father, discussed how these methods apply to different client populations, particularly youth work, and explored the importance of understanding the "why" behind social work interventions rather than just implementing methods. They examined how social workers help clients understand the rationale behind recommended actions, using examples like toilet construction projects and water well installation to illustrate the difference between effective and ineffective interventions. The conversation also touched on the distinction between social work as a helping profession versus other fields like sociology and politics, and considered how these concepts might be applied in practical settings like the Nsamizi training center.
+Next steps
+Martin
+- In future meetings, probe Daddy for reflections on the value proposition and experience of Nsamizi as a social worker training center.
+S
+- Continue reflecting on the conceptual framework of social work, specifically the differentiation between casework, group work, and community work, to prepare for the doctoral-level phase of the project.
+Ukubona
+- Send out a notification on Friday after confirming Daddy's availability to determine if Saturday will be fine for the next meeting.
+- Share the book "Unfaithful Angels" by Harry Specht with Charles.
+- Prepare to lead future sessions that move into the "doctoral-level phase," including the practical application of social work, the organizational structure of the social work department at Makerere, and case studies (e.g., the Rwanda case study).
+Summary
+Connectivity and Technical Issues Discussion
+The meeting participants discussed connectivity issues as they waited for attendees to join. Ukubona mentioned having contact with some participants during the week and noted that Pete had read a message but didn't confirm attendance. The group also briefly discussed technical aspects of video quality in natural light and experienced some audio connectivity challenges with Charles's microphone.
+Social Work and Meeting Updates
+The group discussed their missed meetings over the past two weeks and confirmed plans to send out notifications for future meetings. They reviewed their previous session where they had discussed Daddy's experience in Manchester focusing on social work, including case work, group work, and community work under instructor Sir Cyril Smith. The conversation also touched on political topics regarding Trump and American politics before concluding with a brief mention of Sir Cyril Smith's controversial posthumous revelations about child abuse cases.
+Social Work Methods Discussion
+The discussion focused on social work methods and education, where Ukubona explained that social work practice typically involves three main elements: case management, group work, and community work. Ukubona shared insights about a book called "Fallen Angels" by Harry Specht, which criticized the trend of social workers moving toward wealthier clients in case work rather than serving more needy communities. The conversation then shifted to discussing Ukubona's educational background, including a postgraduate diploma from Manchester and plans to continue to Berkeley, though the transcript ended before completing the details about the transition to Berkeley.
+Academic Background in Social Welfare
+Ukubona explained his academic background, clarifying that he obtained a master's in social welfare in the US system, which is equivalent to a postgraduate degree in the British system. He described his educational path from a postgraduate diploma in group work to pursuing a PhD, noting that US universities typically require a master's before allowing someone to become a PhD candidate. S sought clarification about Ukubona's choice of group work versus other methods, and Ukubona explained that group work involves serving youth clients in group settings, which can be viewed as an expanding social network.
+Network Theory in Youth Work
+Ukubona explained the concept of network theory in social work, describing how nodes represent individuals in roles and edges represent relationships between them, with group work serving as an instrument for changing difficult youth behavior. Martin questioned the applicability of traditional youth work models in today's more individualized society and asked about age definitions for youth work, to which Ukubona responded that the term "youth" is functional and can extend beyond traditional age limits for funding and intervention purposes. The discussion concluded with agreement that youth work could be considered a subset of broader social work, with network theory providing a more flexible framework that expands beyond strict age boundaries.
+Individual Case Management in Social Work
+The discussion centered on whether social workers can intervene to support youth without using group dynamics approaches. Ukubona provided an example from medical practice where a social worker identified environmental factors causing a child's recurring diarrhea, demonstrating how case management can address individual social and environmental issues beyond group dynamics. The conversation highlighted how social workers can identify patterns and address broader environmental and social conditions that affect multiple individuals in the same area.
+Social Work Methodology Categorization
+S expressed confusion about categorizing social work methodologies, particularly differentiating between working with individuals, groups, and communities. Ukubona clarified that social work methods are interrelated and situational, with practitioners needing to adapt their approach based on the context rather than using rigid categories. The discussion concluded with confirmation that communities can also be treated as clients in social work practice.
+Social Work Network Visualization
+Ukubona presented a visualization of a social network created using ChatGPT, showing various groups including family, teachers, friends, extended family, mentors, and youth groups that combine to form community. S inquired about the structural setup of the social work department and how Ukubona's focus shifted from Makerere to Berkeley and PhD studies. Ukubona explained that different social work methods like group work and community work are not isolated but fluid approaches that practitioners should adapt based on the changing situation, using a village example to illustrate how focusing solely on group competition led to neglect of essential values like proper sanitation.
+Social Work Field Definition Discussion
+Ukubona discussed the evolution of language models and their expanding intelligence through broader contextual understanding, while S raised questions about differentiating social work from other fields like sociology and politics when addressing community problems. Ukubona explained that social work differs from these fields as it is a helping profession focused on professionally assisting individuals who cannot help themselves, while sociology is a science and politicians are experts rather than helpers. The discussion highlighted the need to clarify social work's unique role in addressing problems across individual, group, and community levels, particularly regarding vulnerable populations like youth and children.
+Defining Social Work Practices
+The discussion focused on defining social work practices and their distinguishing features. Ukubona explained that social work encompasses various methods including casework, group work, and community work, emphasizing that effective practice requires both appropriate methods and clear educational elements to help clients understand the purpose of their interventions. The conversation included an analogy about toilet depth measurements to illustrate how unclear objectives can lead to unintended consequences, with Ukubona stressings that social workers must articulate the "why" behind their methods to ensure meaningful outcomes.
+Explaining "Why" in Social Work
+Ukubona discussed the importance of explaining the "why" behind social work interventions, using examples like toilet construction and well-sinking projects where people were not convinced to adopt better practices because they didn't understand the benefits. S provided an example from Karamoja where people preferred dirty water over a nearby borehole, highlighting how additional services like water treatment were needed to make the intervention successful. The discussion emphasized that social workers must clearly articulate the rationale behind their recommendations to motivate communities to adopt new practices rather than reverting to old habits.
+Social Work Complexity Discussion
+The group discussed the complexity of social work as a field, noting how it differs from other disciplines like physics due to the multitude of factors involved in explaining social phenomena. They agreed to explore the practical organization of social work departments and consider case studies, including one about multi-generational impacts in Rwanda, to better understand real-world applications. The team decided to pause the discussion and continue exploring these topics in future meetings, particularly focusing on how to structure and analyze the complex factors in social work.
+
+---
+
+WEBVTT
+
+00:05:08.000 --> 00:05:10.000
+Ukubona LLC: Yes, Jay?
+
+00:05:12.000 --> 00:05:14.000
+Ukubona LLC: Jay, hello?
+
+00:05:14.000 --> 00:05:16.000
+Ukubona LLC: You're on mute.
+
+00:05:16.000 --> 00:05:18.000
+Ukubona LLC: Hello.
+
+00:05:19.000 --> 00:05:22.000
+Martin: Hey Dee Dee, I'm here. I'm here.
+
+00:05:21.000 --> 00:05:31.000
+Ukubona LLC: All right, good. Charles and Pia Notchett here. Can you try calling Charles? I sent him a message. I think he may still be sleeping.
+
+00:05:25.000 --> 00:05:26.000
+Martin: Okay.
+
+00:05:31.000 --> 00:05:32.000
+Martin: Okay.
+
+00:05:32.000 --> 00:05:37.000
+Ukubona LLC: I'll call Daddy when all set. Give me a minute too. All right.
+
+00:05:32.000 --> 00:05:34.000
+Martin: With me.
+
+00:05:35.000 --> 00:05:36.000
+Martin: So…
+
+00:05:36.000 --> 00:05:42.000
+Martin: Let me just jump off and coach also, maybe I can stay on, let me see if I can do both.
+
+00:09:15.000 --> 00:09:17.000
+Martin: It'd be…
+
+00:09:18.000 --> 00:09:20.000
+Ukubona LLC: Yep.
+
+00:09:19.000 --> 00:09:23.000
+Martin: I don't know, my guy is not…
+
+00:09:23.000 --> 00:09:25.000
+Martin: It's not pretty.
+
+00:09:24.000 --> 00:09:27.000
+Ukubona LLC: Joe is not answering.
+
+00:09:26.000 --> 00:09:30.000
+Martin: He's not answering, uh… but…
+
+00:09:28.000 --> 00:09:34.000
+Ukubona LLC: Yeah, so we can go ahead. At least I chatted to them during the week.
+
+00:09:30.000 --> 00:09:32.000
+Martin: We can go ahead.
+
+00:09:33.000 --> 00:09:35.000
+Martin: Okay.
+
+00:09:35.000 --> 00:09:37.000
+Martin: Thank you.
+
+00:09:36.000 --> 00:09:41.000
+Ukubona LLC: All right, let me go down Cold Daddy. I just finished a show on him.
+
+00:09:40.000 --> 00:09:44.000
+Martin: Did you try to speak to…
+
+00:09:41.000 --> 00:09:43.000
+Ukubona LLC: Just waiting a lot.
+
+00:09:44.000 --> 00:09:46.000
+Martin: Below the PNB.
+
+00:09:44.000 --> 00:09:47.000
+Ukubona LLC: Pete answered my message.
+
+00:09:47.000 --> 00:09:53.000
+Ukubona LLC: He didn't say whether he was coming, but at least he got the message. He answered.
+
+00:09:50.000 --> 00:09:52.000
+Martin: Be ready.
+
+00:09:52.000 --> 00:09:53.000
+Martin: Okay.
+
+00:09:53.000 --> 00:09:58.000
+Ukubona LLC: He read it. He answered. So just give me like a minute. Let me get that. He's downstairs.
+
+00:09:54.000 --> 00:09:56.000
+Martin: I was like…
+
+00:09:56.000 --> 00:09:59.000
+Martin: The answer didn't be affirmative or what?
+
+00:09:59.000 --> 00:10:02.000
+Ukubona LLC: No, he just answered and said, welcome back.
+
+00:10:03.000 --> 00:10:05.000
+Martin: Welcome back, you.
+
+00:10:05.000 --> 00:10:11.000
+Ukubona LLC: Yeah, so if you can call him, but he read the message.
+
+00:10:07.000 --> 00:10:08.000
+Martin: I'm not…
+
+00:10:08.000 --> 00:10:10.000
+Martin: I'm here.
+
+00:10:10.000 --> 00:10:15.000
+Martin: But he acts like a babe sometimes, he's temperamental and all that again.
+
+00:10:11.000 --> 00:10:12.000
+Ukubona LLC: Yes.
+
+00:10:13.000 --> 00:10:20.000
+Ukubona LLC: Well, at least it's practical. Last time, he was driving somewhere for a meeting, and during the meeting.
+
+00:10:17.000 --> 00:10:19.000
+Martin: Credit to the man.
+
+00:10:19.000 --> 00:10:22.000
+Martin: Credit, you have to give that credit.
+
+00:10:20.000 --> 00:10:21.000
+Ukubona LLC: Huh?
+
+00:10:21.000 --> 00:10:31.000
+Ukubona LLC: Yeah, so that was, uh, that was, uh, that's, uh, Woody Allen, one lesson, uh, he gives is, uh, life's… 80% of life is just showing up.
+
+00:10:30.000 --> 00:10:31.000
+Martin: And we'll…
+
+00:10:31.000 --> 00:10:39.000
+Ukubona LLC: That is showing up. Give me a minute. Let me go pick daddy.
+
+00:10:31.000 --> 00:10:33.000
+Martin: You play that again.
+
+00:10:34.000 --> 00:10:36.000
+Martin: Yeah.
+
+00:10:38.000 --> 00:10:39.000
+Martin: Good.
+
+00:10:40.000 --> 00:10:40.000
+Ukubona LLC: uh…
+
+00:13:51.000 --> 00:13:53.000
+Ukubona LLC: Yep, yep.
+
+00:13:53.000 --> 00:13:55.000
+Ukubona LLC: So that is coming.
+
+00:14:04.000 --> 00:14:06.000
+Ukubona LLC: Jay, you there?
+
+00:14:10.000 --> 00:14:12.000
+Martin: Dee, I'm here.
+
+00:14:12.000 --> 00:14:15.000
+Ukubona LLC: Yeah, that is coming.
+
+00:14:15.000 --> 00:14:17.000
+Ukubona LLC: And his…
+
+00:14:17.000 --> 00:14:20.000
+Ukubona LLC: It's coming, it's coming.
+
+00:14:18.000 --> 00:14:19.000
+Martin: I don't know…
+
+00:14:19.000 --> 00:14:28.000
+Martin: It's funny, maybe when the sun is out, I've just put my camera on. Anyway, Samsung is special. It's looking so sharp.
+
+00:14:20.000 --> 00:14:21.000
+Ukubona LLC: Mm-hmm.
+
+00:14:24.000 --> 00:14:26.000
+Ukubona LLC: Looks sharp.
+
+00:14:28.000 --> 00:14:33.000
+Martin: I can see every single tiny little thing.
+
+00:14:30.000 --> 00:14:32.000
+Ukubona LLC: The Nature Lake?
+
+00:14:33.000 --> 00:14:35.000
+Martin: We're naturally. This is naturally.
+
+00:14:33.000 --> 00:14:35.000
+Ukubona LLC: Natural light.
+
+00:14:35.000 --> 00:14:39.000
+Martin: It's so sh… does it look sharp on your side?
+
+00:14:35.000 --> 00:14:38.000
+Ukubona LLC: Yeah, that's really interesting.
+
+00:14:38.000 --> 00:14:41.000
+Ukubona LLC: Very, very sharp.
+
+00:14:41.000 --> 00:14:42.000
+Ukubona LLC: Very sharp.
+
+00:14:41.000 --> 00:14:43.000
+Martin: Yo.
+
+00:14:43.000 --> 00:14:45.000
+Ukubona LLC: Yeah, yeah, yeah. No, it's true.
+
+00:14:43.000 --> 00:14:46.000
+Martin: Because I'm looking at myself, it looks…
+
+00:14:45.000 --> 00:14:47.000
+Ukubona LLC: It's very impressive.
+
+00:14:46.000 --> 00:14:52.000
+Martin: But I think also with the way the Samsung gaze with.
+
+00:14:52.000 --> 00:15:02.000
+Martin: They recalibrate with the algorithms that AI may be in the background, playing with light and optimizing stuff.
+
+00:14:59.000 --> 00:15:12.000
+Ukubona LLC: Oh, I mean, that has been around. That's the oldest part of AI is the visual. So that has been around from 2013.
+
+00:15:03.000 --> 00:15:05.000
+Martin: Yeah.
+
+00:15:06.000 --> 00:15:07.000
+Martin: See ya.
+
+00:15:11.000 --> 00:15:13.000
+Martin: Yeah.
+
+00:15:12.000 --> 00:15:15.000
+Ukubona LLC: Oh, I guess Charlie's here.
+
+00:15:16.000 --> 00:15:18.000
+Martin: He loves jelly.
+
+00:15:17.000 --> 00:15:18.000
+Ukubona LLC: Yes, Charles?
+
+00:15:18.000 --> 00:15:20.000
+Ukubona LLC: It is chubby.
+
+00:15:20.000 --> 00:15:22.000
+Ukubona LLC: Yes, Charles?
+
+00:15:23.000 --> 00:15:25.000
+Ukubona LLC: Are you on mute?
+
+00:15:27.000 --> 00:15:29.000
+Martin: I can't see him.
+
+00:15:27.000 --> 00:15:29.000
+Ukubona LLC: Good.
+
+00:15:29.000 --> 00:15:31.000
+Martin: I actually can't switch off.
+
+00:15:29.000 --> 00:15:34.000
+Ukubona LLC: Yeah, he's… you can't see him? Oh, I think because you're using…
+
+00:15:32.000 --> 00:15:34.000
+Martin: No.
+
+00:15:35.000 --> 00:15:37.000
+Ukubona LLC: Ask to unmute.
+
+00:15:35.000 --> 00:15:40.000
+Martin: Maybe… it only shows the…
+
+00:15:38.000 --> 00:15:39.000
+Ukubona LLC: Maybe because…
+
+00:15:39.000 --> 00:15:41.000
+Ukubona LLC: Oh, great, yes.
+
+00:15:40.000 --> 00:15:42.000
+Martin: You keep doing.
+
+00:15:41.000 --> 00:15:43.000
+Ukubona LLC: Yeah, just…
+
+00:15:41.000 --> 00:15:48.000
+S: The issue is it unmutes itself. I don't know why, and then I can't.
+
+00:15:46.000 --> 00:15:54.000
+Ukubona LLC: So I think it's on mute as default, so that if you're joining a meeting, you don't interfere.
+
+00:15:54.000 --> 00:15:58.000
+Ukubona LLC: Uh… that is downstairs, it's coming.
+
+00:15:55.000 --> 00:15:57.000
+S: Yeah, yeah.
+
+00:15:58.000 --> 00:16:00.000
+S: Okay.
+
+00:15:59.000 --> 00:16:05.000
+Ukubona LLC: Yeah, yeah. So yeah, we've missed two weeks, I think.
+
+00:16:01.000 --> 00:16:05.000
+S: How are you? How are you guys otherwise?
+
+00:16:02.000 --> 00:16:03.000
+Martin: Hmm?
+
+00:16:05.000 --> 00:16:15.000
+Ukubona LLC: What I'll be doing in the coming weeks, I'll send out a notification on Friday, after confirming with Daddy that, uh, Daddy's availability, so that at least we have a sense.
+
+00:16:15.000 --> 00:16:18.000
+Ukubona LLC: or whether Saturday will be fine.
+
+00:16:15.000 --> 00:16:22.000
+S: Yeah, yeah, yeah. Yeah, Friday is better, because then I really assumed that there was no meeting today, actually.
+
+00:16:19.000 --> 00:16:21.000
+Ukubona LLC: Yeah.
+
+00:16:22.000 --> 00:16:25.000
+Ukubona LLC: Uh, yeah, I realize I forgot to confirm.
+
+00:16:23.000 --> 00:16:24.000
+Martin: Yes.
+
+00:16:24.000 --> 00:16:26.000
+S: Yeah, yeah, yeah.
+
+00:16:26.000 --> 00:16:28.000
+Ukubona LLC: Others, you've been good?
+
+00:16:26.000 --> 00:16:28.000
+Martin: Pretty high, it's…
+
+00:16:27.000 --> 00:16:34.000
+S: Luckily enough, I had not taken off. I normally go riding. I just, I thought.
+
+00:16:31.000 --> 00:16:40.000
+Ukubona LLC: You didn't go hanging out late last night.
+
+00:16:35.000 --> 00:16:45.000
+S: Well, the other time, the other time, yes. The other time I had hanged out, there was, uh… was it Independence Day? I think it was Uganda Independence Day.
+
+00:16:39.000 --> 00:16:41.000
+Martin: Okay.
+
+00:16:41.000 --> 00:16:42.000
+Martin: Mm-hmm.
+
+00:16:43.000 --> 00:16:45.000
+Martin: Really?
+
+00:16:44.000 --> 00:16:47.000
+Ukubona LLC: Oh, yes, yes, it was a defender.
+
+00:16:45.000 --> 00:16:47.000
+Martin: Oh, okay.
+
+00:16:45.000 --> 00:16:51.000
+S: So, I… we had hung out until very late with the Ugandan crew.
+
+00:16:49.000 --> 00:16:51.000
+Ukubona LLC: Ah…
+
+00:16:51.000 --> 00:16:53.000
+Ukubona LLC: Yep.
+
+00:16:52.000 --> 00:16:59.000
+Martin: So, Tali, you see your brother's new look, eh?
+
+00:16:55.000 --> 00:16:56.000
+S: Yes.
+
+00:16:59.000 --> 00:17:03.000
+S: I'm telling you, I'm telling you.
+
+00:16:59.000 --> 00:17:02.000
+Martin: They, they, they, they, they…
+
+00:16:59.000 --> 00:17:00.000
+Ukubona LLC: button.
+
+00:17:02.000 --> 00:17:05.000
+Martin: I, I, I have…
+
+00:17:03.000 --> 00:17:05.000
+S: Yeah, look, you got…
+
+00:17:05.000 --> 00:17:10.000
+Martin: I have promised to cover the costs for a shave.
+
+00:17:08.000 --> 00:17:23.000
+Ukubona LLC: Well, I promise, I promise Jody that I'll remove it as his Christmas gift, as a gift for Christmas.
+
+00:17:12.000 --> 00:17:15.000
+Martin: You can't have them, though.
+
+00:17:18.000 --> 00:17:20.000
+Martin: Bye!
+
+00:17:18.000 --> 00:17:31.000
+S: You can, you can already, you can already, you can already tell somebody who has been in a doze in the cave for the last three months.
+
+00:17:21.000 --> 00:17:26.000
+Martin: It… it's sort of… that… that… was that a…
+
+00:17:23.000 --> 00:17:24.000
+Ukubona LLC: Bye.
+
+00:17:29.000 --> 00:17:33.000
+Ukubona LLC: Oh, yes, yes, not been in board meeting.
+
+00:17:31.000 --> 00:17:38.000
+S: Uh, you, you, you know, you know, you know, you know how Obote used to detect, uh, Museveni's gorillas, huh?
+
+00:17:32.000 --> 00:17:34.000
+Martin: Oh.
+
+00:17:37.000 --> 00:17:39.000
+Ukubona LLC: Uh-huh.
+
+00:17:39.000 --> 00:17:47.000
+S: The guys were in the bullshit.
+
+00:17:45.000 --> 00:17:47.000
+Ukubona LLC: They didn't look groomed.
+
+00:17:45.000 --> 00:17:50.000
+Martin: You'd nip the moat. Nip the moat.
+
+00:17:47.000 --> 00:17:49.000
+Ukubona LLC: Uh, uh…
+
+00:17:47.000 --> 00:17:57.000
+S: You can always tell from the beer that this one you were. Have you been for the account for the last two months where you were, you know?
+
+00:17:52.000 --> 00:17:54.000
+Ukubona LLC: Uh-huh.
+
+00:17:53.000 --> 00:17:54.000
+Martin: Hmm?
+
+00:17:55.000 --> 00:18:03.000
+Martin: So, if you show up with that beard and your American passport.
+
+00:17:56.000 --> 00:17:59.000
+Ukubona LLC: Yeah, good.
+
+00:18:03.000 --> 00:18:04.000
+Ukubona LLC: Uh-huh.
+
+00:18:03.000 --> 00:18:05.000
+S: Thank you.
+
+00:18:03.000 --> 00:18:09.000
+Martin: They'll tell you to join the queue of Abdul El-Sayed.
+
+00:18:11.000 --> 00:18:21.000
+Martin: Meanwhile, Charlie, I don't know that we've not caught up on these midterms, but, you know, Trump is, like, going through, you know, he…
+
+00:18:13.000 --> 00:18:15.000
+S: Yes.
+
+00:18:20.000 --> 00:18:24.000
+Ukubona LLC: Give me a minute as I go to find why Dad is delaying. Let me go…
+
+00:18:23.000 --> 00:18:24.000
+Martin: Sorry.
+
+00:18:24.000 --> 00:18:26.000
+Martin: That bugger…
+
+00:18:25.000 --> 00:18:26.000
+S: Yes.
+
+00:18:26.000 --> 00:18:30.000
+Martin: The way… I mean, the Dems are crazies, but…
+
+00:18:30.000 --> 00:18:48.000
+Martin: The way they wiped out, someone just said, "Only Trump can get a Black man elected senator in Mississippi." Only Trump. Only Trump. They said it has not happened since reconstruction.
+
+00:18:48.000 --> 00:18:49.000
+S: Mmm.
+
+00:18:48.000 --> 00:18:53.000
+Martin: 18, 17, 18 to get to you.
+
+00:18:50.000 --> 00:18:56.000
+S: You know all the intellectuals and the people with brains in the US, eh?
+
+00:18:56.000 --> 00:19:00.000
+S: I've casted Trump, I think, to no end, because…
+
+00:19:00.000 --> 00:19:01.000
+Martin: No, but…
+
+00:19:00.000 --> 00:19:08.000
+S: What this man has not, what this man has not done to their country in terms of global reputation, huh?
+
+00:19:07.000 --> 00:19:09.000
+Martin: Yeah, yeah.
+
+00:19:08.000 --> 00:19:30.000
+S: Of course, domestically, of course, domestically has thoroughly messed them up. And on all the values, the so-called values that they stand for, but they couldn't do anything because once you elect somebody also, you look stupid. You just have to let them be because you elected them. So there's nothing. Now I realize how powerless people can be once a president is a president, you know?
+
+00:19:09.000 --> 00:19:11.000
+Martin: But they need…
+
+00:19:13.000 --> 00:19:15.000
+Martin: Keep each other away.
+
+00:19:24.000 --> 00:19:26.000
+Martin: No, but American…
+
+00:19:29.000 --> 00:19:41.000
+Martin: No, but the American president, you see, these European countries have guardrails. No prime minister can pull off that nonsense. But the US president is a monarch.
+
+00:19:30.000 --> 00:19:31.000
+S: Hey!
+
+00:19:41.000 --> 00:19:45.000
+Martin: That guy's power is…
+
+00:19:41.000 --> 00:19:44.000
+S: Yeah, no, he's a king.
+
+00:19:44.000 --> 00:19:51.000
+S: I mean, it's too much. They, they just, you just, you're helpless with this guy. Totally helpless.
+
+00:19:49.000 --> 00:19:51.000
+Martin: Yeah, yeah.
+
+00:19:49.000 --> 00:19:53.000
+Ukubona LLC: Big doctor.
+
+00:19:51.000 --> 00:19:52.000
+Martin: Yeah.
+
+00:19:51.000 --> 00:19:54.000
+S: Because even, even, because even now.
+
+00:19:53.000 --> 00:19:55.000
+Ukubona LLC: You couldn't work.
+
+00:19:54.000 --> 00:19:55.000
+Martin: the…
+
+00:19:54.000 --> 00:19:57.000
+S: Even now he's even now people are helpless.
+
+00:19:55.000 --> 00:19:57.000
+Martin: He can't beat you.
+
+00:19:57.000 --> 00:19:59.000
+Martin: Yeah, sure. Yeah.
+
+00:19:57.000 --> 00:20:01.000
+S: Yeah, you know that you have a bit of power there, but.
+
+00:20:01.000 --> 00:20:02.000
+Martin: Deadly.
+
+00:20:01.000 --> 00:20:03.000
+Ukubona LLC: I don't know.
+
+00:20:03.000 --> 00:20:06.000
+Ukubona LLC: I'm sorry, I don't know.
+
+00:20:05.000 --> 00:20:07.000
+Martin: Cut it, cut it, cut it.
+
+00:20:05.000 --> 00:20:09.000
+S: Eh, call the trainer, trainer to San Gabriel.
+
+00:20:07.000 --> 00:20:09.000
+Ukubona LLC: Yeah, I think…
+
+00:20:09.000 --> 00:20:14.000
+Ukubona LLC: Vanu… Bakobanti… Zlatian Bajisa.
+
+00:20:14.000 --> 00:20:22.000
+Ukubona LLC: Looking at the other way.
+
+00:20:21.000 --> 00:20:24.000
+Martin: What do you mean?
+
+00:20:22.000 --> 00:20:29.000
+Ukubona LLC: Oh, okay.
+
+00:20:28.000 --> 00:20:31.000
+Martin: Euh, olugiru!
+
+00:20:28.000 --> 00:20:30.000
+S: Uh-huh.
+
+00:20:31.000 --> 00:20:35.000
+Martin: Uh… that'd be…
+
+00:20:31.000 --> 00:20:38.000
+Ukubona LLC: Yeah, so let me pull up our last meeting to see where we ended.
+
+00:20:38.000 --> 00:20:40.000
+Ukubona LLC: Just give me a second.
+
+00:20:40.000 --> 00:20:42.000
+Martin: Curly, curly, curly.
+
+00:20:42.000 --> 00:20:46.000
+S: Yeah, it's a while. It's two weeks now, Richard.
+
+00:20:42.000 --> 00:20:44.000
+Martin: Bye-bye.
+
+00:20:44.000 --> 00:20:47.000
+Ukubona LLC: And we've skipped three weeks since.
+
+00:20:45.000 --> 00:20:46.000
+Martin: Who is it?
+
+00:20:47.000 --> 00:20:49.000
+Martin: Three!
+
+00:20:47.000 --> 00:20:52.000
+Ukubona LLC: Uh, so that was October 31st.
+
+00:20:53.000 --> 00:20:54.000
+Martin: Hey!
+
+00:20:54.000 --> 00:20:57.000
+Ukubona LLC: And, uh…
+
+00:20:55.000 --> 00:20:57.000
+Martin: Yeah, it did.
+
+00:20:57.000 --> 00:20:59.000
+Ukubona LLC: Summary.
+
+00:21:01.000 --> 00:21:02.000
+Martin: Yeah.
+
+00:21:03.000 --> 00:21:10.000
+Martin: And, and just FYI, 11:30.
+
+00:21:06.000 --> 00:21:08.000
+Ukubona LLC: Yes.
+
+00:21:09.000 --> 00:21:13.000
+Ukubona LLC: You run off. Oh, that's far away enough. Yeah.
+
+00:21:10.000 --> 00:21:16.000
+Martin: Um, I have about… that's far away. It's far away, but 11.50, I have to…
+
+00:21:14.000 --> 00:21:15.000
+Ukubona LLC: Yeah.
+
+00:21:15.000 --> 00:21:26.000
+Ukubona LLC: So our last session was actually very interesting. It was just me and Charles and Daddy, but we had moved from… I think we had reached…
+
+00:21:16.000 --> 00:21:18.000
+Martin: I have to jump on another call.
+
+00:21:21.000 --> 00:21:23.000
+Martin: Oh, okay.
+
+00:21:26.000 --> 00:21:28.000
+Ukubona LLC: Manchester.
+
+00:21:28.000 --> 00:21:35.000
+Ukubona LLC: Uh, and I'd gotten into some details in Manchester, what Daddy… Daddy conceptualized social work.
+
+00:21:35.000 --> 00:21:37.000
+Ukubona LLC: As, uh…
+
+00:21:37.000 --> 00:21:39.000
+Ukubona LLC: As, uh…
+
+00:21:39.000 --> 00:21:43.000
+Ukubona LLC: Case study or case walk.
+
+00:21:43.000 --> 00:21:58.000
+Ukubona LLC: Group dynamics, group work. The methods of treatment. The methods, methods of treatment in social work, case work as one, group work as the other, group dynamics and community work.
+
+00:21:58.000 --> 00:22:07.000
+Ukubona LLC: Yeah. And that his focus in Manchester was community work. Group work. Oh, group work, yes, sorry, group work.
+
+00:22:04.000 --> 00:22:06.000
+Martin: Thank you.
+
+00:22:06.000 --> 00:22:07.000
+Martin: Thank you.
+
+00:22:07.000 --> 00:22:17.000
+Ukubona LLC: And that, uh, his, uh, that his, uh, uh, his, uh, instructor or professor or…
+
+00:22:07.000 --> 00:22:09.000
+S: Excuse me.
+
+00:22:16.000 --> 00:22:17.000
+Martin: Okay.
+
+00:22:17.000 --> 00:22:19.000
+S: Okay.
+
+00:22:17.000 --> 00:22:29.000
+Ukubona LLC: Uh… Cyril Smith. This was Cyril Smith. And, uh, so when you give names of people, I Google, and we find out that he was actually knighted.
+
+00:22:19.000 --> 00:22:20.000
+S: Should I talk? It's okay.
+
+00:22:21.000 --> 00:22:23.000
+S: No.
+
+00:22:23.000 --> 00:22:25.000
+S: Okay, good morning.
+
+00:22:26.000 --> 00:22:27.000
+S: Okay.
+
+00:22:29.000 --> 00:22:44.000
+Ukubona LLC: He was Sir Cyril Smith, but he passed away in 2010. Uh, but the results came up with also a lot of controversy. Uh, post-mortem, uh, it was found out that he had so many… uh, Johnny, you need to see this.
+
+00:22:30.000 --> 00:22:31.000
+Martin: Oh!
+
+00:22:31.000 --> 00:22:32.000
+Martin: Oh!
+
+00:22:42.000 --> 00:22:44.000
+S: Okay, let's…
+
+00:22:44.000 --> 00:22:45.000
+S: Okay, man.
+
+00:22:44.000 --> 00:22:47.000
+Martin: I did ask, okay, just, just, just.
+
+00:22:44.000 --> 00:22:47.000
+Ukubona LLC: Cyril Smith.
+
+00:22:47.000 --> 00:22:54.000
+Ukubona LLC: And yes, and so it turned out that there are cases against him of child abuse.
+
+00:22:49.000 --> 00:22:53.000
+S: Yeah, but it shouldn't repeat.
+
+00:22:54.000 --> 00:23:05.000
+Ukubona LLC: Uh, so, so for someone who has been doing casework, and has been knighted for that, and this casework, casework, sorry, group work, but this is group work amongst youth.
+
+00:22:54.000 --> 00:22:56.000
+S: Yuck.
+
+00:22:56.000 --> 00:22:57.000
+S: Thank you.
+
+00:22:57.000 --> 00:23:00.000
+S: 07. Okay, thank you.
+
+00:22:58.000 --> 00:23:00.000
+Martin: Hello?
+
+00:23:00.000 --> 00:23:01.000
+S: Mm-hmm.
+
+00:23:04.000 --> 00:23:06.000
+Martin: Mm-hmm.
+
+00:23:05.000 --> 00:23:15.000
+Ukubona LLC: Yeah, that he met the very youth that he was helping. That's just — I thought that — interesting.
+
+00:23:06.000 --> 00:23:07.000
+Martin: Well…
+
+00:23:12.000 --> 00:23:15.000
+S: Thanks for this.
+
+00:23:15.000 --> 00:23:19.000
+Ukubona LLC: So then your daddy has run into very interesting people. Not interesting, sad.
+
+00:23:19.000 --> 00:23:20.000
+Martin: No.
+
+00:23:19.000 --> 00:23:33.000
+Ukubona LLC: Ah, well, interesting enough. But, uh, that's… so anyway, uh, so this places us squarely around, uh… I know we're going beyond this, but this is 772?
+
+00:23:20.000 --> 00:23:21.000
+S: No problem.
+
+00:23:21.000 --> 00:23:22.000
+Martin: I will.
+
+00:23:21.000 --> 00:23:22.000
+S: Good.
+
+00:23:33.000 --> 00:23:37.000
+Ukubona LLC: 70… around 72.
+
+00:23:35.000 --> 00:23:40.000
+Martin: Charlie, are you that hungry?
+
+00:23:37.000 --> 00:23:39.000
+Ukubona LLC: Alright.
+
+00:23:39.000 --> 00:23:42.000
+Ukubona LLC: So, I wanted to…
+
+00:23:40.000 --> 00:23:54.000
+S: Hey, you guys can see me. Oh my God, I forgot my… Oh my God. Oh my God, okay. Okay, take care.
+
+00:23:40.000 --> 00:23:43.000
+Martin: We can see you!
+
+00:23:43.000 --> 00:23:48.000
+Ukubona LLC: You're going to come. Yeah. You're going to come. You're going to come.
+
+00:23:44.000 --> 00:23:46.000
+Martin: We're like…
+
+00:23:48.000 --> 00:23:51.000
+Ukubona LLC: Okay, so the order is 21.
+
+00:23:51.000 --> 00:23:53.000
+Ukubona LLC: That's the one.
+
+00:23:54.000 --> 00:23:58.000
+Ukubona LLC: I've finished the manual.
+
+00:23:56.000 --> 00:24:00.000
+S: No, I have a I have a colleague.
+
+00:23:58.000 --> 00:24:00.000
+Martin: Uh-huh.
+
+00:23:59.000 --> 00:24:05.000
+Ukubona LLC: Mm-hmm. That is just as pretty. Called Ukomakech?
+
+00:24:00.000 --> 00:24:03.000
+S: I don't know whether you know him, he's called Robert Comma C.
+
+00:24:02.000 --> 00:24:03.000
+Martin: Hey.
+
+00:24:05.000 --> 00:24:11.000
+S: Rogat Kumatech, he's the country director for Plan International here.
+
+00:24:06.000 --> 00:24:08.000
+Ukubona LLC: Yes.
+
+00:24:10.000 --> 00:24:12.000
+Ukubona LLC: Yes.
+
+00:24:11.000 --> 00:24:17.000
+S: I mean, he just stays next door, so he brought me some pork this morning.
+
+00:24:16.000 --> 00:24:28.000
+Ukubona LLC: You have great neighbors. And did you leave anything for us? Well, we haven't developed technology, but…
+
+00:24:24.000 --> 00:24:26.000
+S: I…
+
+00:24:24.000 --> 00:24:28.000
+Martin: Daddy, Daddy, I'm not sure you'd want that.
+
+00:24:27.000 --> 00:24:34.000
+S: I was trying to mute. I forgot that my camera was on. I was just looking for the mute thing.
+
+00:24:32.000 --> 00:24:40.000
+Ukubona LLC: You muted the sound, not the video.
+
+00:24:34.000 --> 00:24:40.000
+S: This thing of yours is so difficult to mute, eh? You know, it's difficult to unmute myself.
+
+00:24:36.000 --> 00:24:38.000
+Martin: Yes, please.
+
+00:24:41.000 --> 00:24:46.000
+S: I find it unmuted already, then when I open the camera, it mutes itself now.
+
+00:24:46.000 --> 00:24:48.000
+Ukubona LLC: Uh-huh.
+
+00:24:46.000 --> 00:24:50.000
+S: I can't find the mute button.
+
+00:24:48.000 --> 00:24:49.000
+Martin: Yeah.
+
+00:24:49.000 --> 00:24:51.000
+Ukubona LLC: Uh-huh.
+
+00:24:49.000 --> 00:24:51.000
+Martin: Anyway…
+
+00:24:51.000 --> 00:24:53.000
+Ukubona LLC: So, so that is saying, uh.
+
+00:24:51.000 --> 00:24:56.000
+S: Yeah. So, so there are three, just Kadi, Kadi, sorry, let's read, read.
+
+00:24:54.000 --> 00:24:57.000
+Ukubona LLC: Yes, go ahead, go ahead.
+
+00:24:56.000 --> 00:25:00.000
+S: There was case management and group. There was a third. What was the third one?
+
+00:24:59.000 --> 00:25:01.000
+Ukubona LLC: Community. Community.
+
+00:25:00.000 --> 00:25:03.000
+S: Ah, community, yes, yes.
+
+00:25:02.000 --> 00:25:04.000
+Ukubona LLC: Yes, yes.
+
+00:25:03.000 --> 00:25:07.000
+S: Those are the elements of social work.
+
+00:25:06.000 --> 00:25:11.000
+Ukubona LLC: No methods. The methods. On social work practice. Methods of practice.
+
+00:25:07.000 --> 00:25:08.000
+S: But we…
+
+00:25:11.000 --> 00:25:15.000
+S: OK, do they also cost you to the course design?
+
+00:25:15.000 --> 00:25:17.000
+Ukubona LLC: I believe so.
+
+00:25:15.000 --> 00:25:24.000
+S: Throughout, is it a universal design for all the, uh, any coursework? Anywhere I go would be addressing those three elements?
+
+00:25:19.000 --> 00:25:21.000
+Ukubona LLC: Courses.
+
+00:25:21.000 --> 00:25:25.000
+Ukubona LLC: When you're designing courses, do you have those in consideration?
+
+00:25:25.000 --> 00:25:29.000
+Ukubona LLC: when designing courses academically.
+
+00:25:29.000 --> 00:25:31.000
+Ukubona LLC: Muqas design, muqas…
+
+00:25:31.000 --> 00:25:37.000
+Ukubona LLC: Well, every, every, every discipline has a method for.
+
+00:25:37.000 --> 00:25:54.000
+Ukubona LLC: practicing. So. No, for course. So, Mesa, when you're designing courses in university, do you have considerations of these categories. Yes, that is why they sent me to Manchester in order to become an expert in group dynamics.
+
+00:25:54.000 --> 00:25:58.000
+Ukubona LLC: Okay, Charles, I guess that answers you.
+
+00:25:57.000 --> 00:26:07.000
+S: So, so it means that, uh, if you are going to do coursework, you either do case… in terms of specialization, either you go for casework, or groupwork, or community work. Is that what it means?
+
+00:26:06.000 --> 00:26:08.000
+Ukubona LLC: Hmm, yeah. Correct.
+
+00:26:08.000 --> 00:26:10.000
+S: Uh, just to be sure…
+
+00:26:08.000 --> 00:26:13.000
+Ukubona LLC: Correct. Correct. Yeah. And and.
+
+00:26:11.000 --> 00:26:13.000
+S: Yeah, that, uh…
+
+00:26:13.000 --> 00:26:22.000
+Ukubona LLC: I know this may be jumping the gun, but that is thesis advisor chair.
+
+00:26:13.000 --> 00:26:15.000
+S: Mm-hmm.
+
+00:26:22.000 --> 00:26:28.000
+Ukubona LLC: of your thesis committee or something. It was called Harry — was this Harry Specht?
+
+00:26:28.000 --> 00:26:35.000
+Ukubona LLC: I had a specter, I was the dean. Oh, was the dean of the school. So he wrote a book in the 90s called, uh…
+
+00:26:35.000 --> 00:26:42.000
+Ukubona LLC: Fallen angels that day. I don't know if I shared that with you and fallen angels. He was arguing that.
+
+00:26:42.000 --> 00:26:49.000
+Ukubona LLC: The social work profession should really be targeting groups and communities.
+
+00:26:49.000 --> 00:26:50.000
+Ukubona LLC: But the money…
+
+00:26:50.000 --> 00:27:04.000
+Ukubona LLC: is in casework, going like almost like psychotherapy, where wealthy clients need help, and they go to a doctor, or in this case a social worker. So that's casework. But for.
+
+00:27:04.000 --> 00:27:13.000
+Ukubona LLC: almost affluent people. And it's a trend. There's been a trend in the towards the nineties and 2 thousands, and.
+
+00:27:13.000 --> 00:27:22.000
+Ukubona LLC: Daddy's former chair was decrying the trend that the wealthy people are taking away the professionals from.
+
+00:27:22.000 --> 00:27:26.000
+Ukubona LLC: the the more needy people towards them.
+
+00:27:26.000 --> 00:27:31.000
+Ukubona LLC: in case work. So I thought that was just a tiny little thing to throw out there.
+
+00:27:32.000 --> 00:27:42.000
+Ukubona LLC: Uh, anyway. So, so, so I don't, I was asking Daddy what time this season was, like, uh, by 72 he was back.
+
+00:27:34.000 --> 00:27:37.000
+S: Very interesting, yeah.
+
+00:27:42.000 --> 00:27:47.000
+Ukubona LLC: So, this is… So, do I have the… So, when the trial already returned to…
+
+00:27:47.000 --> 00:27:50.000
+Ukubona LLC: get it. But.
+
+00:27:52.000 --> 00:27:53.000
+Ukubona LLC: Yeah. Okay.
+
+00:27:54.000 --> 00:27:59.000
+Ukubona LLC: Okay, so I know I'd already covered ground beyond 72.
+
+00:27:59.000 --> 00:28:02.000
+Ukubona LLC: We had even reached 74.
+
+00:28:01.000 --> 00:28:04.000
+S: Yeah, yeah, yeah, yeah, yeah. Well…
+
+00:28:02.000 --> 00:28:10.000
+Ukubona LLC: So I think we're in position to start talking about movement around what led to Berkeley.
+
+00:28:10.000 --> 00:28:12.000
+Ukubona LLC: UC Berkeley.
+
+00:28:12.000 --> 00:28:17.000
+Ukubona LLC: I want to add… I mean, no, the details of…
+
+00:28:17.000 --> 00:28:20.000
+Ukubona LLC: How you transition from a care?
+
+00:28:20.000 --> 00:28:24.000
+Ukubona LLC: You're back from Manchester. How'd you end up?
+
+00:28:22.000 --> 00:28:33.000
+S: So, so in that, yeah. So in that case, then, uh, this was a full transit from… I mean, after Manchester, you are now committed to market it as a lecturer, right? Senior lecturer, I assume.
+
+00:28:33.000 --> 00:28:36.000
+Ukubona LLC: No, not… No, not senior.
+
+00:28:33.000 --> 00:28:35.000
+S: Um…
+
+00:28:37.000 --> 00:28:39.000
+S: Ah, okay.
+
+00:28:37.000 --> 00:28:41.000
+Ukubona LLC: Full lecture. Lecture, a full lecture.
+
+00:28:40.000 --> 00:28:43.000
+S: Poor lecturer, okay.
+
+00:28:42.000 --> 00:28:43.000
+Ukubona LLC: Yep.
+
+00:28:43.000 --> 00:28:49.000
+S: Just to be sure about the certificate from Manchester, that was a diploma, right?
+
+00:28:49.000 --> 00:29:02.000
+Ukubona LLC: That was postgraduate. Postgraduate diploma. You know, the English have all these names. Yeah, it was a postgraduate diploma.
+
+00:28:49.000 --> 00:28:51.000
+S: What did you call it?
+
+00:28:51.000 --> 00:28:55.000
+Martin: The diploma. Postgraduate diploma.
+
+00:28:53.000 --> 00:28:55.000
+S: Postgraduate diploma.
+
+00:29:02.000 --> 00:29:05.000
+Ukubona LLC: Because I was already a graduate from McKinley.
+
+00:29:05.000 --> 00:29:07.000
+S: Hmm.
+
+00:29:05.000 --> 00:29:07.000
+Ukubona LLC: Sure.
+
+00:29:07.000 --> 00:29:08.000
+Ukubona LLC: and uh…
+
+00:29:09.000 --> 00:29:12.000
+Ukubona LLC: Now, now, because.
+
+00:29:13.000 --> 00:29:19.000
+Ukubona LLC: Uh, a master's in the English system would have taken me another two years.
+
+00:29:19.000 --> 00:29:20.000
+Martin: Oh, hang on.
+
+00:29:20.000 --> 00:29:22.000
+Ukubona LLC: Jesse Masters.
+
+00:29:20.000 --> 00:29:22.000
+Martin: Okay.
+
+00:29:23.000 --> 00:29:24.000
+S: Mm-hmm.
+
+00:29:24.000 --> 00:29:33.000
+Ukubona LLC: So I, so I did supposed to graduate, returned to McKenzie with, and it is supposed to graduate.
+
+00:29:24.000 --> 00:29:26.000
+S: Okay.
+
+00:29:33.000 --> 00:29:37.000
+Ukubona LLC: Diploma that I used to go to. Berkeley. Berkeley.
+
+00:29:37.000 --> 00:29:43.000
+Ukubona LLC: And the math and the answers because it was called the postgraduate diploma.
+
+00:29:43.000 --> 00:29:48.000
+Ukubona LLC: Uh, the… the Americans won't call that, uh.
+
+00:29:48.000 --> 00:29:54.000
+Ukubona LLC: equivalent to a master's. So I took another.
+
+00:29:54.000 --> 00:29:57.000
+Ukubona LLC: And I don't know if she graduates.
+
+00:29:57.000 --> 00:30:01.000
+Ukubona LLC: It wasn't, of course, supposed to graduate, but it took me longer.
+
+00:30:01.000 --> 00:30:02.000
+Martin: And…
+
+00:30:01.000 --> 00:30:10.000
+Ukubona LLC: to qualify as a doctoral candidate. Did you get a degree, a master's?
+
+00:30:06.000 --> 00:30:08.000
+Martin: Did you add that?
+
+00:30:08.000 --> 00:30:13.000
+Martin: Did you get a master's in social welfare?
+
+00:30:11.000 --> 00:30:15.000
+Ukubona LLC: Yes. So you got your master's. I had to get a master's.
+
+00:30:16.000 --> 00:30:20.000
+Ukubona LLC: I want to use the opportunity to clarify terms.
+
+00:30:17.000 --> 00:30:20.000
+Martin: Dad, you're breaking. I can't hear you.
+
+00:30:21.000 --> 00:30:29.000
+Ukubona LLC: Thank you. Let's use this opportunity to clarify terms since the term postgraduate does not exist in the US.
+
+00:30:29.000 --> 00:30:33.000
+Ukubona LLC: It's graduate. They use the term graduate in the US.
+
+00:30:33.000 --> 00:30:42.000
+Ukubona LLC: So, when they say graduate, it's really the equivalent of postgraduate in the British system. Correct. Uh, because daddy was in the graduate school of…
+
+00:30:43.000 --> 00:30:46.000
+Ukubona LLC: Yeah. It's such a, such a work.
+
+00:30:46.000 --> 00:30:48.000
+Ukubona LLC: Oh…
+
+00:30:47.000 --> 00:30:51.000
+S: Just to go back a little bit on your choice of group.
+
+00:30:48.000 --> 00:30:49.000
+Ukubona LLC: But…
+
+00:30:49.000 --> 00:30:51.000
+Ukubona LLC: Okay.
+
+00:30:51.000 --> 00:30:59.000
+S: What did you… I'm just trying to clarify, there was something that led you to do the group rather than the case management or the community one?
+
+00:30:59.000 --> 00:31:04.000
+S: What was it again, just to clarify that? I know we covered it a bit, but I'm just trying to remember.
+
+00:31:03.000 --> 00:31:09.000
+Ukubona LLC: I did youth work in Manchester, but youth work…
+
+00:31:09.000 --> 00:31:13.000
+Ukubona LLC: At that level is a graduate what?
+
+00:31:13.000 --> 00:31:17.000
+Ukubona LLC: or post-graduate thing, study.
+
+00:31:18.000 --> 00:31:20.000
+Ukubona LLC: And, um…
+
+00:31:21.000 --> 00:31:24.000
+Ukubona LLC: When I got it.
+
+00:31:24.000 --> 00:31:26.000
+Ukubona LLC: What did I do?
+
+00:31:27.000 --> 00:31:29.000
+Ukubona LLC: I returned…
+
+00:31:29.000 --> 00:31:31.000
+Ukubona LLC: to my calendar.
+
+00:31:32.000 --> 00:31:35.000
+Ukubona LLC: with a postgraduate diploma.
+
+00:31:35.000 --> 00:31:41.000
+Ukubona LLC: In, in what, in group, in group work or group dynamics.
+
+00:31:43.000 --> 00:31:44.000
+Ukubona LLC: So…
+
+00:31:45.000 --> 00:31:47.000
+Ukubona LLC: And at that time.
+
+00:31:47.000 --> 00:31:51.000
+Ukubona LLC: I wanted now to get a proper.
+
+00:31:51.000 --> 00:31:54.000
+Ukubona LLC: Master's and a doctorate.
+
+00:31:54.000 --> 00:31:56.000
+Ukubona LLC: So I applied.
+
+00:31:56.000 --> 00:31:58.000
+Ukubona LLC: to, oh.
+
+00:31:59.000 --> 00:32:02.000
+Ukubona LLC: I applied to, to…
+
+00:32:03.000 --> 00:32:05.000
+Ukubona LLC: From Barker.
+
+00:32:06.000 --> 00:32:17.000
+Ukubona LLC: Actually, the main idea was not to get another postgraduate diploma, but a degree. A degree, postgraduate degree.
+
+00:32:17.000 --> 00:32:19.000
+Ukubona LLC: And, uh…
+
+00:32:20.000 --> 00:32:27.000
+Ukubona LLC: No, not postgraduate. I went to get a PhD.
+
+00:32:27.000 --> 00:32:35.000
+Ukubona LLC: But they won't allow me to be to study for this until I have what?
+
+00:32:35.000 --> 00:32:37.000
+Ukubona LLC: got a post-graduate.
+
+00:32:37.000 --> 00:32:39.000
+Ukubona LLC: Uh, qualification.
+
+00:32:40.000 --> 00:32:41.000
+Ukubona LLC: So…
+
+00:32:41.000 --> 00:32:42.000
+Ukubona LLC: um…
+
+00:32:43.000 --> 00:32:45.000
+Ukubona LLC: I go to…
+
+00:32:45.000 --> 00:32:54.000
+Ukubona LLC: I got a master's of social welfare. For them, they got a master's in social welfare.
+
+00:32:54.000 --> 00:33:10.000
+Ukubona LLC: and I was then doing it concurrently with the coursework in doctorate work. Actually, I could add to that, because I think it's a general American system. You can actually get a Phd. Without a masters.
+
+00:33:10.000 --> 00:33:12.000
+Ukubona LLC: However.
+
+00:33:12.000 --> 00:33:16.000
+Ukubona LLC: You have to become a PhD candidate first.
+
+00:33:16.000 --> 00:33:28.000
+Ukubona LLC: And, uh, it typically takes one to two years to do the coursework. Then you do what's called a comprehensive exam by the department that you're in. Yes. When you pass it, you become a candidate.
+
+00:33:28.000 --> 00:33:36.000
+Ukubona LLC: You don't have a master's, but since you've already done the equivalent of a master's, you may as well get the degree.
+
+00:33:29.000 --> 00:33:30.000
+S: Mm-hmm. Okay.
+
+00:33:36.000 --> 00:33:47.000
+Ukubona LLC: So I go to the… So you still got the degree. Yeah. Now, if someone has a master's from that university, then enrolls into a PhD program, usually they are ready candidates.
+
+00:33:37.000 --> 00:33:38.000
+S: Mmhm.
+
+00:33:47.000 --> 00:34:01.000
+Ukubona LLC: If you have a master's from another university, say you're from Harvard, and you come to Berkeley for Phd. You'll have to do that coursework again. The universities don't acknowledge your stuff from another university. They don't.
+
+00:33:47.000 --> 00:33:48.000
+S: Mm-hmm.
+
+00:34:00.000 --> 00:34:03.000
+Martin: Wow.
+
+00:34:01.000 --> 00:34:03.000
+Ukubona LLC: So, yeah, yeah.
+
+00:34:03.000 --> 00:34:08.000
+Ukubona LLC: So, Daddy, back to you. I just thought, because this is… Uh-huh.
+
+00:34:05.000 --> 00:34:14.000
+S: So I wanted to clarify. Yeah, thanks for that. I wanted to clarify further the issue of youth work because youth.
+
+00:34:14.000 --> 00:34:15.000
+S: Group.
+
+00:34:15.000 --> 00:34:23.000
+S: Groups. Is it the equivalent to youth organizations or because groups can be?
+
+00:34:23.000 --> 00:34:33.000
+S: I mean, it's like, are you talking about young people organizations, group dynamics, young people organizations? I need to understand a little bit more, because if you say youth groups.
+
+00:34:28.000 --> 00:34:30.000
+Martin: Mm-hmm.
+
+00:34:31.000 --> 00:34:34.000
+Martin: What Newport entails.
+
+00:34:33.000 --> 00:34:40.000
+S: So it can be a methodology of teaching which is grouping people and stuff like that, but but.
+
+00:34:37.000 --> 00:34:40.000
+Ukubona LLC: It turns out that…
+
+00:34:40.000 --> 00:34:46.000
+Ukubona LLC: These three methods of practice I was talking about the other day.
+
+00:34:46.000 --> 00:34:48.000
+Ukubona LLC: These are three methods.
+
+00:34:49.000 --> 00:34:52.000
+Ukubona LLC: The group work was for the youth.
+
+00:34:53.000 --> 00:34:56.000
+Ukubona LLC: Casework is full.
+
+00:34:56.000 --> 00:35:04.000
+Ukubona LLC: this individual. Psychological. Psychological problems. In fact, it is regarded as a more.
+
+00:35:02.000 --> 00:35:03.000
+S: Mm-hmm.
+
+00:35:05.000 --> 00:35:11.000
+Ukubona LLC: As a more, as a more superior thing to be.
+
+00:35:11.000 --> 00:35:16.000
+Ukubona LLC: A caseworker — Caseworker is almost medical doctor, psychiatry.
+
+00:35:17.000 --> 00:35:18.000
+S: Mm-hmm.
+
+00:35:19.000 --> 00:35:28.000
+S: The other one was for youth, but why do you call it group? There is something to do with the grouping. I want to understand that aspect. Is it youth organizations or?
+
+00:35:24.000 --> 00:35:27.000
+Ukubona LLC: Who would be clients?
+
+00:35:27.000 --> 00:35:30.000
+Ukubona LLC: The clients are usually youth.
+
+00:35:31.000 --> 00:35:34.000
+Ukubona LLC: And they are served in groups.
+
+00:35:34.000 --> 00:35:47.000
+Ukubona LLC: So, Charles, I would like to mention that in the language that I was trying to propose last time of networks, social networks.
+
+00:35:47.000 --> 00:35:52.000
+Ukubona LLC: Uh, you could see and you could view all this as an expanding social network.
+
+00:35:52.000 --> 00:36:10.000
+Ukubona LLC: In networks, you have a node, like an individual or someone occupying a given role. Then the edges are what's connecting those roles. Daddy has a role as a father. That's one node. Then we are sons, where three of us are three different nodes, and we're connected.
+
+00:36:10.000 --> 00:36:23.000
+Ukubona LLC: then you can go on connecting other relations, and that expands. So, with the node, when you study that node, maybe someone is having trouble fulfilling their duties in that node. That would be casework.
+
+00:36:24.000 --> 00:36:33.000
+Ukubona LLC: Someone is having trouble with their role as a child, as a parent, as a mother or something.
+
+00:36:33.000 --> 00:36:39.000
+Ukubona LLC: That would be casework. But then group work will be.
+
+00:36:39.000 --> 00:36:46.000
+Ukubona LLC: a number of nodes. As the network expands, the first node is family.
+
+00:36:46.000 --> 00:36:57.000
+Ukubona LLC: And as it expands, you get community. And I believe a lot of youth work comes where there's gaps, huge gaps in the family network, typically.
+
+00:36:57.000 --> 00:37:05.000
+Ukubona LLC: Either abandoned children, street children, or stem trouble. This is psychology.
+
+00:37:03.000 --> 00:37:07.000
+Martin: So, you don't work even over at…
+
+00:37:05.000 --> 00:37:07.000
+Ukubona LLC: You would be able…
+
+00:37:07.000 --> 00:37:12.000
+Martin: Broad term that encompasses.
+
+00:37:07.000 --> 00:37:10.000
+Ukubona LLC: Would be able to handle people.
+
+00:37:11.000 --> 00:37:15.000
+Ukubona LLC: Young people through groups.
+
+00:37:15.000 --> 00:37:21.000
+Ukubona LLC: When you are handling, if you have a troublesome boy.
+
+00:37:21.000 --> 00:37:23.000
+Ukubona LLC: Young person.
+
+00:37:23.000 --> 00:37:28.000
+Ukubona LLC: Then you convene or you convene a group.
+
+00:37:29.000 --> 00:37:32.000
+Ukubona LLC: The group is going to be your instrument.
+
+00:37:32.000 --> 00:37:35.000
+Ukubona LLC: for changing this very difficult youth.
+
+00:37:35.000 --> 00:37:40.000
+Ukubona LLC: So the group is looked at as a, as an instrument.
+
+00:37:41.000 --> 00:37:45.000
+Ukubona LLC: Hence the word group dynamics.
+
+00:37:45.000 --> 00:37:49.000
+Ukubona LLC: You will find that you cannot change.
+
+00:37:50.000 --> 00:37:53.000
+Ukubona LLC: If you put him in a group context.
+
+00:37:53.000 --> 00:38:00.000
+Ukubona LLC: You'll be what? You'll be better equipped to handle that person.
+
+00:38:00.000 --> 00:38:02.000
+Ukubona LLC: So…
+
+00:38:02.000 --> 00:38:04.000
+Ukubona LLC: The youth.
+
+00:38:04.000 --> 00:38:06.000
+Ukubona LLC: They use…
+
+00:38:06.000 --> 00:38:09.000
+Ukubona LLC: Youth work, as we called it.
+
+00:38:09.000 --> 00:38:11.000
+Ukubona LLC: Youth work.
+
+00:38:11.000 --> 00:38:19.000
+Ukubona LLC: Is used or you use you use groups groups to deliver services to use.
+
+00:38:20.000 --> 00:38:27.000
+Ukubona LLC: Group dynamics is the method. Jay, you had a question which I think we didn't hear.
+
+00:38:22.000 --> 00:38:24.000
+Martin: Beautiful.
+
+00:38:27.000 --> 00:38:29.000
+Martin: That is clear.
+
+00:38:29.000 --> 00:38:32.000
+Ukubona LLC: Jay, your question or it's answered?
+
+00:38:33.000 --> 00:38:41.000
+Ukubona LLC: You had a question. You had a question. Apparently, we have forgotten. I think it's frozen. His connection is failing.
+
+00:38:34.000 --> 00:38:38.000
+Martin: If you're looking…
+
+00:38:41.000 --> 00:38:46.000
+Ukubona LLC: We'll continue. I think his connection. Jay, are you back? Yes.
+
+00:38:42.000 --> 00:38:43.000
+Martin: Big…
+
+00:38:43.000 --> 00:38:47.000
+Martin: You are breaking. Can you hear me?
+
+00:38:46.000 --> 00:38:51.000
+Ukubona LLC: Okay, we can hear you now. You had a question, I think, which we did hear.
+
+00:38:48.000 --> 00:38:53.000
+Martin: I'm back, but I've got enough camera. I…
+
+00:38:53.000 --> 00:38:54.000
+Ukubona LLC: That's fine.
+
+00:38:53.000 --> 00:38:55.000
+Martin: Yeah, you're…
+
+00:38:54.000 --> 00:38:57.000
+Ukubona LLC: You have a question?
+
+00:38:56.000 --> 00:39:01.000
+Martin: Yeah, my question to Daddy was that… Yes, Caddy, can you hear me?
+
+00:39:01.000 --> 00:39:03.000
+Ukubona LLC: Yes, yes.
+
+00:39:02.000 --> 00:39:03.000
+S: Yes.
+
+00:39:03.000 --> 00:39:05.000
+Martin: Kadi, can you hear me?
+
+00:39:04.000 --> 00:39:06.000
+S: I, I…
+
+00:39:05.000 --> 00:39:07.000
+Ukubona LLC: Yes.
+
+00:39:05.000 --> 00:39:14.000
+Martin: Okay, my question, for youth work to be effective, it presupposes that there are.
+
+00:39:06.000 --> 00:39:07.000
+S: Yeah.
+
+00:39:14.000 --> 00:39:26.000
+Martin: functional structures within society, which can form a platform for engaging with the youth. Daddy, I just want you to have a bit of… some reflections.
+
+00:39:26.000 --> 00:39:31.000
+Martin: As to the applicability of this model.
+
+00:39:31.000 --> 00:39:36.000
+Martin: Today, given the evolution of society as we know it, it being much more…
+
+00:39:37.000 --> 00:39:44.000
+Martin: Fractured youth living much more individualized, uh.
+
+00:39:44.000 --> 00:39:45.000
+Martin: Lives.
+
+00:39:45.000 --> 00:39:51.000
+Martin: Uh, vis-a-vis what it was like in the 70s. Is there any place for the youth work?
+
+00:39:51.000 --> 00:39:55.000
+Martin: model and the group work dynamics approach today.
+
+00:39:54.000 --> 00:39:55.000
+Ukubona LLC: Good day.
+
+00:39:55.000 --> 00:39:57.000
+Ukubona LLC: Yes.
+
+00:39:57.000 --> 00:39:58.000
+Ukubona LLC: Um…
+
+00:39:58.000 --> 00:40:00.000
+Martin: Let's hear that.
+
+00:40:01.000 --> 00:40:03.000
+Ukubona LLC: Whatever.
+
+00:40:02.000 --> 00:40:04.000
+Martin: Your reflection.
+
+00:40:03.000 --> 00:40:06.000
+Ukubona LLC: Wherever you need to…
+
+00:40:06.000 --> 00:40:11.000
+Ukubona LLC: to change because the whole thing is about changing the people.
+
+00:40:12.000 --> 00:40:15.000
+Ukubona LLC: If you want to change the youth.
+
+00:40:15.000 --> 00:40:17.000
+Ukubona LLC: You have to, you better use the group.
+
+00:40:18.000 --> 00:40:24.000
+Ukubona LLC: The group has certain dynamics that change.
+
+00:40:23.000 --> 00:40:24.000
+Martin: Mm-hmm.
+
+00:40:24.000 --> 00:40:25.000
+Ukubona LLC: Somebody.
+
+00:40:26.000 --> 00:40:31.000
+Ukubona LLC: If you approach him as an individual, you're wasting your time.
+
+00:40:31.000 --> 00:40:35.000
+Ukubona LLC: But the group generates certain…
+
+00:40:35.000 --> 00:40:41.000
+Ukubona LLC: dynamics which make the person change his way of looking at the world.
+
+00:40:41.000 --> 00:40:45.000
+Ukubona LLC: I have a question. Follow up on that.
+
+00:40:45.000 --> 00:40:51.000
+Ukubona LLC: I believe that many of these youth will not have strong family.
+
+00:40:51.000 --> 00:41:04.000
+Ukubona LLC: uh, you know, networks? That depends on what kind of problem they have. It could be a problem, actually, in the home. Oh, oh, oh, oh. I said the only way to handle him.
+
+00:41:04.000 --> 00:41:08.000
+Ukubona LLC: Yeah, he's a fellow youth. Fellow youth. And you will change him.
+
+00:41:08.000 --> 00:41:15.000
+Ukubona LLC: Okay. Especially when they, they, they start making the final view.
+
+00:41:15.000 --> 00:41:21.000
+Ukubona LLC: Or laughing at him. And then the group, the third group. The group, yes. Appears.
+
+00:41:21.000 --> 00:41:25.000
+Ukubona LLC: I am behind. Okay. Okay.
+
+00:41:24.000 --> 00:41:27.000
+Martin: Yeah, and for you, thank you.
+
+00:41:24.000 --> 00:41:26.000
+S: I really want…
+
+00:41:26.000 --> 00:41:28.000
+S: Mmm.
+
+00:41:28.000 --> 00:41:30.000
+Martin: I think the way…
+
+00:41:28.000 --> 00:41:29.000
+S: I wanted to…
+
+00:41:30.000 --> 00:41:34.000
+S: Yeah, go ahead, go ahead, go ahead, go ahead, go ahead.
+
+00:41:30.000 --> 00:41:42.000
+Martin: Sorry, go ahead. Okay, the way, the way I, and I think I agree with Debbie, the way youth, the strength of the peer.
+
+00:41:42.000 --> 00:41:45.000
+Martin: peer group structure. It's quite…
+
+00:41:43.000 --> 00:41:45.000
+Ukubona LLC: Mm-hmm.
+
+00:41:45.000 --> 00:41:51.000
+Martin: It's quite… that is just… I know I don't want to get pedantic here, but, uh, what is youth…
+
+00:41:51.000 --> 00:41:54.000
+Martin: the age group.
+
+00:41:54.000 --> 00:41:57.000
+Martin: you were working with, what is the youth? Because…
+
+00:41:56.000 --> 00:41:57.000
+Ukubona LLC: You go.
+
+00:41:57.000 --> 00:42:01.000
+Martin: I know that is interpreted differently in different places.
+
+00:42:01.000 --> 00:42:05.000
+Ukubona LLC: And for different purposes, mm-hmm.
+
+00:42:02.000 --> 00:42:04.000
+Martin: What age was it?
+
+00:42:05.000 --> 00:42:09.000
+Ukubona LLC: What is a typical age group? Typical, not textbook.
+
+00:42:11.000 --> 00:42:14.000
+Martin: Dad, it's a question to you.
+
+00:42:13.000 --> 00:42:15.000
+Ukubona LLC: I think, uh…
+
+00:42:16.000 --> 00:42:18.000
+Martin: Okay.
+
+00:42:16.000 --> 00:42:20.000
+Ukubona LLC: Whatever is good, youth.
+
+00:42:20.000 --> 00:42:27.000
+Ukubona LLC: In fact, this is very manual. That's the serial. Serial Smith. Serial Smith.
+
+00:42:29.000 --> 00:42:31.000
+Ukubona LLC: Watered somebody.
+
+00:42:32.000 --> 00:42:36.000
+Ukubona LLC: who was another author, he said.
+
+00:42:36.000 --> 00:42:37.000
+Ukubona LLC: Oh.
+
+00:42:38.000 --> 00:42:40.000
+Ukubona LLC: use…
+
+00:42:40.000 --> 00:42:48.000
+Ukubona LLC: He's too good to be wasted on all the yard. That's him? No, he was. Yeah, yeah. Wait a minute.
+
+00:42:50.000 --> 00:42:55.000
+Ukubona LLC: He quoted, I think he quoted somebody.
+
+00:42:55.000 --> 00:43:03.000
+Ukubona LLC: who was another writer in the same area of work, and he was saying that.
+
+00:43:03.000 --> 00:43:06.000
+Ukubona LLC: This right, right up.
+
+00:43:06.000 --> 00:43:10.000
+Ukubona LLC: This writer says the youth is too good.
+
+00:43:10.000 --> 00:43:16.000
+Ukubona LLC: to be wasted on the young. That was a time when people really have a good time.
+
+00:43:17.000 --> 00:43:18.000
+Ukubona LLC: I'm there.
+
+00:43:17.000 --> 00:43:19.000
+Martin: You.
+
+00:43:19.000 --> 00:43:25.000
+Ukubona LLC: To yeah, some young people may not realize how beautiful.
+
+00:43:25.000 --> 00:43:29.000
+Ukubona LLC: What they have. Yeah. What, what they have.
+
+00:43:29.000 --> 00:43:34.000
+Ukubona LLC: And the other slightly older people.
+
+00:43:34.000 --> 00:43:46.000
+Ukubona LLC: would be envying them. Hence to say it is being wasted on the what? On the young. But Jenny's question was age. What typical age are we talking of? Typical.
+
+00:43:46.000 --> 00:43:50.000
+Ukubona LLC: I think it is functional. It depends on.
+
+00:43:50.000 --> 00:43:53.000
+Ukubona LLC: Oh, the issue at hand. Hmm.
+
+00:43:53.000 --> 00:43:55.000
+Ukubona LLC: Oh.
+
+00:43:54.000 --> 00:44:08.000
+Martin: Eddie, could you… would you support me as a 40-year-old in Manchester? Would your work support someone in their 40s facing this problem? Or you…
+
+00:44:05.000 --> 00:44:15.000
+Ukubona LLC: A 40-year-old. Hence the use of the word youth is too good to be what? So would a 40-year-old qualify as a client?
+
+00:44:13.000 --> 00:44:18.000
+Martin: Yeah. So, Daddy. So, Daddy, there's a reason I'm heading here.
+
+00:44:15.000 --> 00:44:21.000
+Ukubona LLC: They try to extend what? The boundary.
+
+00:44:20.000 --> 00:44:22.000
+Martin: So you…
+
+00:44:21.000 --> 00:44:28.000
+Ukubona LLC: Because it's so good, the waste don't work, but it's going illegally.
+
+00:44:22.000 --> 00:44:24.000
+Martin: So could it just be?
+
+00:44:25.000 --> 00:44:26.000
+Martin: Yeah.
+
+00:44:28.000 --> 00:44:29.000
+Martin: Mmm.
+
+00:44:28.000 --> 00:44:30.000
+Ukubona LLC: That's a good story.
+
+00:44:30.000 --> 00:44:37.000
+Ukubona LLC: Uh, because, um… Even for funding? For funding, but also…
+
+00:44:37.000 --> 00:44:38.000
+Ukubona LLC: Fully go.
+
+00:44:38.000 --> 00:44:40.000
+Ukubona LLC: Uh, handling…
+
+00:44:40.000 --> 00:44:42.000
+Martin: Yeah.
+
+00:44:40.000 --> 00:44:42.000
+Ukubona LLC: Oh.
+
+00:44:42.000 --> 00:44:44.000
+Ukubona LLC: Somebody.
+
+00:44:45.000 --> 00:44:49.000
+Ukubona LLC: And even then, it's not really strictly legal.
+
+00:44:49.000 --> 00:44:50.000
+Ukubona LLC: But, um…
+
+00:44:51.000 --> 00:44:57.000
+Ukubona LLC: If they are trying to treat you more softly with soft gloves.
+
+00:44:57.000 --> 00:45:02.000
+Ukubona LLC: They do emphasize the youth aspect of it.
+
+00:45:01.000 --> 00:45:03.000
+Martin: Okay.
+
+00:45:02.000 --> 00:45:05.000
+Ukubona LLC: Yeah, go for it.
+
+00:45:03.000 --> 00:45:19.000
+Martin: So clearly youth work seems to be from where I'm standing, like a subset of social work because once you remove the strict terms of the age limits, you're now dealing with society and people. It's a social intervention and youth work.
+
+00:45:19.000 --> 00:45:25.000
+Martin: could be a subset of the broader social work. If a 50-year-old can be.
+
+00:45:21.000 --> 00:45:23.000
+S: Yeah, yeah.
+
+00:45:25.000 --> 00:45:29.000
+Martin: bill can be being supported in this regard.
+
+00:45:26.000 --> 00:45:28.000
+Ukubona LLC: Good.
+
+00:45:28.000 --> 00:45:40.000
+Ukubona LLC: Jay, I like that because that's what I was also trying to introduce this network language into. Because networks are just, there's no boundary in a network.
+
+00:45:40.000 --> 00:45:53.000
+Ukubona LLC: Uh, there's nothing that says this network stops here. So, it's just an expanding group of nodes and edges of relationships, expanding out from the individual to family to neighbor.
+
+00:45:43.000 --> 00:45:45.000
+Martin: Yeah.
+
+00:45:53.000 --> 00:45:54.000
+Martin: That's…
+
+00:45:53.000 --> 00:45:56.000
+Ukubona LLC: There's no very strict boundary. Yeah.
+
+00:45:57.000 --> 00:46:05.000
+Martin: And this is getting really interesting, because, Daddy, you've told us quite a lot about the approaches to social work and the like.
+
+00:45:57.000 --> 00:45:58.000
+Ukubona LLC: No.
+
+00:45:57.000 --> 00:45:59.000
+S: Okay, yeah.
+
+00:45:59.000 --> 00:46:01.000
+S: It's been.
+
+00:46:05.000 --> 00:46:17.000
+Martin: But there are interventions that where you have talked about a social worker going to the home and supporting an individual youth who is trouble without not necessarily using the group dynamics approach.
+
+00:46:18.000 --> 00:46:28.000
+Martin: Can a social worker be intervening to support the social issues of a youth without using the group dynamics approach?
+
+00:46:28.000 --> 00:46:31.000
+Martin: Because I'm trying to reconcile to it.
+
+00:46:28.000 --> 00:46:33.000
+S: That's the case management, no? Is that the case management there now?
+
+00:46:30.000 --> 00:46:35.000
+Ukubona LLC: I think. That's a great question, actually, Deirdre.
+
+00:46:34.000 --> 00:46:37.000
+S: But that's case management now, no?
+
+00:46:36.000 --> 00:46:40.000
+Ukubona LLC: That it is. Jay, why don't you describe this case?
+
+00:46:37.000 --> 00:46:41.000
+S: That's case management because case management is limited.
+
+00:46:41.000 --> 00:46:42.000
+Ukubona LLC: Uh…
+
+00:46:41.000 --> 00:46:44.000
+Martin: Paddy, you could paraphrase what I've said.
+
+00:46:43.000 --> 00:46:53.000
+Ukubona LLC: Daddy, oh, we did a question. So John is saying he has had you describe cases where a social worker has gone.
+
+00:46:53.000 --> 00:46:56.000
+Ukubona LLC: to a youth's home.
+
+00:46:56.000 --> 00:46:59.000
+Ukubona LLC: to help with interventions.
+
+00:47:00.000 --> 00:47:02.000
+Ukubona LLC: Uh… the…
+
+00:47:00.000 --> 00:47:04.000
+Martin: Without necessarily using the group dynamics approach.
+
+00:47:02.000 --> 00:47:10.000
+Ukubona LLC: That dynamics is asking whether to fall. I think you're making that distinction as long as.
+
+00:47:11.000 --> 00:47:20.000
+Ukubona LLC: There is a group. Yes, yes, yes. And it is of younger people. People need not be…
+
+00:47:20.000 --> 00:47:25.000
+Ukubona LLC: need not be of a legal legal age as such.
+
+00:47:26.000 --> 00:47:42.000
+Ukubona LLC: The important thing is that there is something, an impact they have on each other, which you could utilize to change that path. I think I'll note that Daddy said that of course these definitions are also artificial.
+
+00:47:34.000 --> 00:47:35.000
+Martin: See ya.
+
+00:47:42.000 --> 00:47:44.000
+Martin: Yeah.
+
+00:47:42.000 --> 00:47:52.000
+Ukubona LLC: So yeah, and it's worth noting that in my, I think my 4th year or 5th year of medical school.
+
+00:47:52.000 --> 00:47:59.000
+Ukubona LLC: I was rotating in one of the pediatric divisions, the diarrhea unit.
+
+00:47:59.000 --> 00:48:14.000
+Ukubona LLC: And the social worker, we had social workers from our area. Actually, this one was local, local social worker, and that is responsible for some of these social workers being in the curriculum of Mulago. One of the social workers identified a child who had.
+
+00:48:11.000 --> 00:48:12.000
+Martin: Yeah.
+
+00:48:14.000 --> 00:48:38.000
+Ukubona LLC: been coming back, being discharged and coming back, discharged and coming back with diarrhea. So we went with this. We went as caseworkers. So I was in my, I believe, 5th year. We went to Kawempe, one of the 2, their neighbors, to the home of the child. So we went to see the environment that's bringing this child this revolving door.
+
+00:48:20.000 --> 00:48:21.000
+Martin: Mmm.
+
+00:48:29.000 --> 00:48:30.000
+Martin: Mm-hmm.
+
+00:48:38.000 --> 00:48:48.000
+Ukubona LLC: He comes with diarrhea, seriously dehydrated. We treat. Three days later, you recognize someone who looks familiar, and he's back with diarrhea.
+
+00:48:48.000 --> 00:48:59.000
+Ukubona LLC: So when you went to the settings, you see the settings, you're like, oh, so I feel like that's a nice example of casework, very specifically medical casework.
+
+00:48:49.000 --> 00:48:50.000
+Martin: Yeah.
+
+00:48:59.000 --> 00:49:11.000
+Ukubona LLC: But here, in fact, there's even no group dynamic. It's just the environment, which was the problem. The word environment is appropriate.
+
+00:49:11.000 --> 00:49:18.000
+Ukubona LLC: It's about the condition under which the child is living, and because.
+
+00:49:12.000 --> 00:49:13.000
+Martin: Yeah.
+
+00:49:18.000 --> 00:49:20.000
+Ukubona LLC: The condition.
+
+00:49:21.000 --> 00:49:22.000
+Ukubona LLC: Uh, is…
+
+00:49:24.000 --> 00:49:27.000
+Ukubona LLC: Isn't well fed?
+
+00:49:27.000 --> 00:49:42.000
+Ukubona LLC: Then after a while, the same person is coming back. In this case. The mother. It is the same mother who is failing to do what is required to do. That would be social environment.
+
+00:49:42.000 --> 00:49:49.000
+Ukubona LLC: In this case, there's also physical environment. The latrines were at a higher level than the house.
+
+00:49:49.000 --> 00:49:59.000
+Ukubona LLC: And there's rain draining from the latrines, and the infant is crawling. This one is more economic. Environmental, yeah. That's why he's…
+
+00:49:59.000 --> 00:50:02.000
+Ukubona LLC: returning all the time because.
+
+00:50:02.000 --> 00:50:04.000
+Ukubona LLC: Question. Cool.
+
+00:50:04.000 --> 00:50:07.000
+Ukubona LLC: It's coming because of a shortage of what?
+
+00:50:07.000 --> 00:50:14.000
+Ukubona LLC: appropriate appropriate food types of foods. So.
+
+00:50:12.000 --> 00:50:14.000
+S: Mm-hmm.
+
+00:50:14.000 --> 00:50:28.000
+Ukubona LLC: You are surprised, you are surprised, you are not surprised when you see the same mother coming back with the kwachako child. It ceases, it ceases to be.
+
+00:50:32.000 --> 00:50:42.000
+Ukubona LLC: It is very clear the problem is not a family problem as such. It is much bigger.
+
+00:50:42.000 --> 00:50:57.000
+Ukubona LLC: coming from the same area, and you can, as doctors write, you know, the address, where did the mother come from, where did it, you know, they start connecting the condition.
+
+00:50:58.000 --> 00:51:01.000
+Ukubona LLC: Where are the charities growing up?
+
+00:51:01.000 --> 00:51:04.000
+Ukubona LLC: And the problem.
+
+00:51:04.000 --> 00:51:09.000
+Ukubona LLC: The problem is typical. Yes.
+
+00:51:09.000 --> 00:51:12.000
+Ukubona LLC: People who are coming from that area.
+
+00:51:12.000 --> 00:51:16.000
+Ukubona LLC: Hmm. Like, this is Kawenpei.
+
+00:51:16.000 --> 00:51:23.000
+Ukubona LLC: Where you were taking these children, or you were going to do your special doctor students.
+
+00:51:24.000 --> 00:51:27.000
+Ukubona LLC: That's the place where they used to go for.
+
+00:51:27.000 --> 00:51:44.000
+Ukubona LLC: But in this specific case, we're not doing field work. It was a patient who was coming back all the time, so we're going to their homes. But the person who is teaching will point out. Yes, yes, yes. And if you see, this is the same.
+
+00:51:44.000 --> 00:51:56.000
+Ukubona LLC: The person whom we met the other day. Yes. This is the same mother who brought their child. Yes, yes. That's the work of the what?
+
+00:51:56.000 --> 00:52:03.000
+Ukubona LLC: of the field instructor. Correct. To sense ties to the student.
+
+00:52:03.000 --> 00:52:10.000
+Ukubona LLC: And you notice the the similarity of circumstances that.
+
+00:52:10.000 --> 00:52:21.000
+Ukubona LLC: prevailing between this client or this patient, there's something similar or something common. Yes.
+
+00:52:21.000 --> 00:52:24.000
+Ukubona LLC: And we can attribute these two.
+
+00:52:25.000 --> 00:52:29.000
+Ukubona LLC: Environment. Yeah.
+
+00:52:29.000 --> 00:52:32.000
+Ukubona LLC: physical and social environment.
+
+00:52:31.000 --> 00:52:33.000
+S: So I have some.
+
+00:52:32.000 --> 00:52:36.000
+Ukubona LLC: Economic career. An economic career. Charles?
+
+00:52:36.000 --> 00:52:46.000
+S: So I'm still struggling with the concepts here because there can be methodologies or approaches to taking care of people, whether through a group.
+
+00:52:46.000 --> 00:52:56.000
+S: Or through focusing on the individual, you know, directly dealing with that person, or dealing with the community. Because I'm sticking to the three groupings, right?
+
+00:52:55.000 --> 00:52:57.000
+Ukubona LLC: Yes.
+
+00:52:56.000 --> 00:53:11.000
+S: And I want to differentiate between methodologies of how you do the work, whether you do it through a group, whether you deal it with an individual or you work with a community, because I'm not getting it in terms of social work, in terms of social workers.
+
+00:53:07.000 --> 00:53:10.000
+Ukubona LLC: Visa, Easter, Visa.
+
+00:53:11.000 --> 00:53:26.000
+S: Define a disciplina. Porque na educação eu posso dizer, ok, eu usei. Sim, eu posso. Eu posso. Então eu estou tentando entender de.
+
+00:53:14.000 --> 00:53:16.000
+Ukubona LLC: Mmm.
+
+00:53:26.000 --> 00:53:33.000
+S: Social, porque eu não quero mixar o métodos, porque eu não entendi que eu vou ter cuidar dessa questão.
+
+00:53:33.000 --> 00:53:50.000
+S: Esse problema individual. Problema individual. Via um grupo de pessoas introduzem e lidar com eles. Mas também, quando você pode ver como você está dizendo. Visit the past the moment but.
+
+00:53:42.000 --> 00:53:43.000
+Ukubona LLC: Okay.
+
+00:53:50.000 --> 00:53:55.000
+S: She has also mentioned there's a third area which is community now.
+
+00:53:55.000 --> 00:53:58.000
+S: So you want to differentiate approaches.
+
+00:53:58.000 --> 00:54:08.000
+S: or methods of social work to… to also discipline, social work discipline groupings or areas. So I need to get a little bit of that clarity from him.
+
+00:54:08.000 --> 00:54:26.000
+Ukubona LLC: Charles, let me first ask you a question. You said you don't want to mix the methods. What struck me there is that there's something called mixed methods that I've had. So I just want to throw that out. Methods should continue with the together.
+
+00:54:17.000 --> 00:54:30.000
+S: Yes, yes, yes, you can, you can mix all of them, you can mix everything and address all of them in one, in one of the three, so I understand, yes.
+
+00:54:30.000 --> 00:54:32.000
+Ukubona LLC: Uh, dead.
+
+00:54:31.000 --> 00:54:36.000
+S: But I want to categorize social work because up to now I don't get it.
+
+00:54:36.000 --> 00:54:37.000
+Ukubona LLC: And.
+
+00:54:36.000 --> 00:54:38.000
+S: I need to understand.
+
+00:54:38.000 --> 00:54:50.000
+S: uh, because you can have diff… different, uh, you… you know, areas, or professional… I don't know how to categorize what… what to call them, but I want to differentiate, uh, the…
+
+00:54:48.000 --> 00:54:51.000
+Ukubona LLC: For any formal categories.
+
+00:54:50.000 --> 00:54:58.000
+S: As a teacher, I can deal with students in a whole group classroom, right? They can learn as a group.
+
+00:54:52.000 --> 00:54:54.000
+Ukubona LLC: Okay.
+
+00:54:58.000 --> 00:55:13.000
+S: I can also deal with the child centered approach where I focus on and in my view, I'm like case management. I'm dealing with one particular case of a child that have particular learning difficulties. I deal with them as a child. So that's to me is equivalent to case management.
+
+00:55:13.000 --> 00:55:28.000
+S: But I can deal with learning as a community, a learning community also. So I was trying to categorize the things that Dadia has given, but I saw that it's mixed up in terms of a methodological approach.
+
+00:55:17.000 --> 00:55:19.000
+Martin: Okay, great.
+
+00:55:26.000 --> 00:55:30.000
+Martin: I think it's agnostic. I think it's agnostic.
+
+00:55:28.000 --> 00:55:39.000
+S: So I wanted to understand a little bit of that clarity, more of a conceptual clarity. Remember this particular thing we are talking about here, this particular book would help.
+
+00:55:39.000 --> 00:55:40.000
+Ukubona LLC: Yes.
+
+00:55:39.000 --> 00:55:51.000
+S: Other people will come from a social work angle. They will benefit from… greatly from his knowledge of social work, and I think we need to clarify things a little bit more. If I'm confused, I need to… others would be confused as well.
+
+00:55:44.000 --> 00:55:46.000
+Ukubona LLC: Yeah.
+
+00:55:48.000 --> 00:55:50.000
+Ukubona LLC: I like that.
+
+00:55:52.000 --> 00:55:54.000
+Ukubona LLC: I think that's good, Daddy.
+
+00:55:54.000 --> 00:55:57.000
+Ukubona LLC: Well, um…
+
+00:55:59.000 --> 00:56:03.000
+Ukubona LLC: There is this thing, we use the word method.
+
+00:56:04.000 --> 00:56:06.000
+Ukubona LLC: You remember that?
+
+00:56:06.000 --> 00:56:12.000
+Ukubona LLC: Yes. You can use the group work method, the youth work method.
+
+00:56:12.000 --> 00:56:23.000
+Ukubona LLC: or the, the group I have mentioned the group Yes. Or individual method where things to do better when you are dealing with.
+
+00:56:23.000 --> 00:56:30.000
+Ukubona LLC: The individual where he may even disclose something he cannot disclose among.
+
+00:56:31.000 --> 00:56:33.000
+Ukubona LLC: another group of people.
+
+00:56:33.000 --> 00:56:35.000
+Ukubona LLC: Yep.
+
+00:56:36.000 --> 00:56:37.000
+Ukubona LLC: Um…
+
+00:56:38.000 --> 00:56:45.000
+Ukubona LLC: That is why in our field we encourage people to know that this.
+
+00:56:45.000 --> 00:56:52.000
+Ukubona LLC: These areas of work are interrelated, interrelated, and they.
+
+00:56:52.000 --> 00:56:54.000
+Ukubona LLC: arbitrary.
+
+00:56:54.000 --> 00:56:56.000
+Ukubona LLC: assist to each other.
+
+00:56:56.000 --> 00:57:10.000
+Ukubona LLC: You must know when to switch on this, leave that one, go to the next one, the next method and so on. There are no watertight compartments of methods.
+
+00:57:10.000 --> 00:57:22.000
+Ukubona LLC: It's just the situation which tells us it is time we changed it. Let us try him. Let us try him if we are handling him with his fair youth.
+
+00:57:22.000 --> 00:57:25.000
+Ukubona LLC: Yes, yes. You should, you'll see.
+
+00:57:24.000 --> 00:57:25.000
+Martin: Yep.
+
+00:57:25.000 --> 00:57:26.000
+Ukubona LLC: Thank you.
+
+00:57:26.000 --> 00:57:35.000
+Ukubona LLC: His behavior or softening in certain area or saying, ah, there I were. Now you are talking.
+
+00:57:35.000 --> 00:57:43.000
+Ukubona LLC: Because you are doing it in a, a different word. Context. Context.
+
+00:57:43.000 --> 00:57:44.000
+Ukubona LLC: And.
+
+00:57:44.000 --> 00:57:46.000
+Ukubona LLC: And, um.
+
+00:57:47.000 --> 00:58:02.000
+Ukubona LLC: As you know, young people have a way of looking down upon. Older people. Older people. They would now treat you as a case.
+
+00:58:02.000 --> 00:58:12.000
+Ukubona LLC: Oh, they're treating you as the case.
+
+00:58:05.000 --> 00:58:07.000
+S: Thank you.
+
+00:58:06.000 --> 00:58:08.000
+Martin: Mm-hmm.
+
+00:58:08.000 --> 00:58:13.000
+S: Thank you.
+
+00:58:12.000 --> 00:58:13.000
+Ukubona LLC: Okay.
+
+00:58:13.000 --> 00:58:23.000
+Ukubona LLC: Another year, you'll get a new finding. Yeah. Because you have discovered.
+
+00:58:23.000 --> 00:58:28.000
+Ukubona LLC: What switches them on if they are youth?
+
+00:58:26.000 --> 00:58:27.000
+S: Okay.
+
+00:58:28.000 --> 00:58:34.000
+Ukubona LLC: So I just extracted shots. Can you see the image?
+
+00:58:29.000 --> 00:58:30.000
+S: Mm-hmm.
+
+00:58:30.000 --> 00:58:37.000
+S: So can the community be a client now?
+
+00:58:37.000 --> 00:58:38.000
+Ukubona LLC: Yes.
+
+00:58:37.000 --> 00:58:43.000
+S: You see, there is the third group now is the community. Are you treating the community as a client as well?
+
+00:58:39.000 --> 00:58:42.000
+Ukubona LLC: It can be. It doesn't work.
+
+00:58:42.000 --> 00:58:44.000
+Ukubona LLC: Azure, can I have this?
+
+00:58:44.000 --> 00:58:49.000
+Ukubona LLC: Sure. Characteristic.
+
+00:58:44.000 --> 00:58:51.000
+S: You are treating the community as a client, you're treating the small group, then the case management.
+
+00:58:45.000 --> 00:58:46.000
+Martin: Wow.
+
+00:58:50.000 --> 00:58:57.000
+Ukubona LLC: Which makes you think that these, these formulate or constitute.
+
+00:58:57.000 --> 00:59:12.000
+Ukubona LLC: a type of client in group form. They have certain ways of behaving that are similar, and if you are to handle them at all, you must recognize this characteristic.
+
+00:59:12.000 --> 00:59:15.000
+Ukubona LLC: and handled them accordingly.
+
+00:59:14.000 --> 00:59:16.000
+S: Mmm.
+
+00:59:15.000 --> 00:59:25.000
+Ukubona LLC: It makes sense. I produced a visualization. I don't know if that's helpful. I just extracted a…
+
+00:59:16.000 --> 00:59:18.000
+S: Makes sense.
+
+00:59:25.000 --> 00:59:33.000
+Ukubona LLC: uh, transcripts from, uh, the session so far, and asked ChatGPT to create a visualization of a social network.
+
+00:59:33.000 --> 00:59:37.000
+Ukubona LLC: And the case is here.
+
+00:59:38.000 --> 00:59:39.000
+S: Okay.
+
+00:59:38.000 --> 00:59:50.000
+Ukubona LLC: and and the people and the communities there. And so there are no solid boundaries. But you can. These are other sort of groups, family teachers, friends.
+
+00:59:50.000 --> 00:59:57.000
+Ukubona LLC: extended family mentors. So all kinds of groups exist, and the youth group is just one.
+
+00:59:58.000 --> 01:00:02.000
+S: Yeah. So… yeah.
+
+00:59:58.000 --> 01:00:05.000
+Ukubona LLC: And all of those combined to make community. Yeah.
+
+01:00:02.000 --> 01:00:19.000
+S: So I think I wanted to just say that now, during the time when Daddy was in Makerere, after coming from Manchester, assuming these were the professional areas, would one say that the department is divided in these departments, sub-departments, and that.
+
+01:00:19.000 --> 01:00:28.000
+S: Different lecturers specialize in one of those, and then I would like to know how, when you shifted on to the graduates.
+
+01:00:28.000 --> 01:00:33.000
+S: Studies at Berkeley and and of course subsequently the the PhD.
+
+01:00:33.000 --> 01:00:39.000
+S: Whether there was a shift, whether you kept the youth angle, the group.
+
+01:00:39.000 --> 01:00:53.000
+S: The group angle, I need to just understand a little bit in terms of the structural setup of the social work department, because there are different lecturers there. I'm assuming they're not teaching the same thing. Everybody's.
+
+01:00:53.000 --> 01:01:03.000
+S: Somebody is teaching something else different. Just to have a bit of that sense of work and what subsequently you did as graduate and PhD.
+
+01:00:53.000 --> 01:00:57.000
+Ukubona LLC: Hello, can you hear me?
+
+01:01:03.000 --> 01:01:05.000
+S: What this led to?
+
+01:01:07.000 --> 01:01:08.000
+Ukubona LLC: No.
+
+01:01:08.000 --> 01:01:17.000
+Ukubona LLC: As I said, don't look at these things as as being in a watertight compartment.
+
+01:01:18.000 --> 01:01:23.000
+Ukubona LLC: There are certain ways people behave when they are in the groups.
+
+01:01:23.000 --> 01:01:31.000
+Ukubona LLC: There are certain ways how they behave when they are behaving as a community.
+
+01:01:31.000 --> 01:01:32.000
+Ukubona LLC: Okay.
+
+01:01:32.000 --> 01:01:34.000
+Ukubona LLC: And, uh…
+
+01:01:36.000 --> 01:01:38.000
+Ukubona LLC: Oh.
+
+01:01:40.000 --> 01:01:45.000
+Ukubona LLC: I guess you are wondering, for example, regarding.
+
+01:01:48.000 --> 01:01:54.000
+Ukubona LLC: What is there, what is special about the speciality of group work?
+
+01:01:54.000 --> 01:01:57.000
+Ukubona LLC: The speciality of community work.
+
+01:01:57.000 --> 01:02:03.000
+Ukubona LLC: The speciality of casework. What is special about them?
+
+01:02:03.000 --> 01:02:05.000
+Ukubona LLC: No.
+
+01:02:05.000 --> 01:02:08.000
+Ukubona LLC: When do you want to switch gears?
+
+01:02:08.000 --> 01:02:10.000
+Ukubona LLC: I believe.
+
+01:02:10.000 --> 01:02:11.000
+Ukubona LLC: Oh.
+
+01:02:11.000 --> 01:02:20.000
+Ukubona LLC: move on to another method, another method that, so in other words, we, we as teachers.
+
+01:02:21.000 --> 01:02:24.000
+Ukubona LLC: And as far as practitioners.
+
+01:02:24.000 --> 01:02:31.000
+Ukubona LLC: You have to see the changing situation and see where you to run to.
+
+01:02:31.000 --> 01:02:37.000
+Ukubona LLC: This would be brought out if we approach.
+
+01:02:37.000 --> 01:02:39.000
+Ukubona LLC: That's why…
+
+01:02:39.000 --> 01:02:40.000
+Ukubona LLC: These methods are.
+
+01:02:40.000 --> 01:02:45.000
+Ukubona LLC: I told it to all, but some are specializing.
+
+01:02:45.000 --> 01:02:47.000
+Ukubona LLC: For example.
+
+01:02:48.000 --> 01:02:50.000
+Ukubona LLC: When do you use…
+
+01:02:51.000 --> 01:02:58.000
+Ukubona LLC: When do you make the decision to handle so and so when he's in a group setting?
+
+01:02:58.000 --> 01:03:06.000
+Ukubona LLC: When do you use the community as a method? Yeah.
+
+01:03:06.000 --> 01:03:12.000
+Ukubona LLC: As a target unit. As a target unit, that's the word.
+
+01:03:14.000 --> 01:03:17.000
+Ukubona LLC: We had a teacher.
+
+01:03:17.000 --> 01:03:19.000
+Ukubona LLC: Oh, did you know?
+
+01:03:19.000 --> 01:03:22.000
+Ukubona LLC: It was… it was…
+
+01:03:22.000 --> 01:03:23.000
+Ukubona LLC: Ted and Gus.
+
+01:03:24.000 --> 01:03:27.000
+Ukubona LLC: That there is far too much emphasis.
+
+01:03:28.000 --> 01:03:29.000
+Ukubona LLC: Oh no.
+
+01:03:32.000 --> 01:03:35.000
+Ukubona LLC: On what?
+
+01:03:35.000 --> 01:03:38.000
+Ukubona LLC: We are forgetting that.
+
+01:03:38.000 --> 01:03:40.000
+Ukubona LLC: People do change.
+
+01:03:41.000 --> 01:03:44.000
+Ukubona LLC: For example, there was a village.
+
+01:03:46.000 --> 01:03:48.000
+Ukubona LLC: Universal girl.
+
+01:03:48.000 --> 01:03:52.000
+Ukubona LLC: which was winning competitions.
+
+01:03:53.000 --> 01:04:01.000
+Ukubona LLC: Every time they are the best village over there, over there.
+
+01:04:02.000 --> 01:04:03.000
+Ukubona LLC: Why?
+
+01:04:02.000 --> 01:04:03.000
+S: Mm-hmm, mm-h.
+
+01:04:04.000 --> 01:04:06.000
+Ukubona LLC: Because…
+
+01:04:06.000 --> 01:04:08.000
+Ukubona LLC: Delinda.
+
+01:04:08.000 --> 01:04:13.000
+Ukubona LLC: was emphasizing the victory of the group.
+
+01:04:13.000 --> 01:04:15.000
+Ukubona LLC: Mmhm.
+
+01:04:15.000 --> 01:04:16.000
+Ukubona LLC: And, uh…
+
+01:04:17.000 --> 01:04:20.000
+Ukubona LLC: Was forgetting that actually.
+
+01:04:20.000 --> 01:04:24.000
+Ukubona LLC: Groups behave differently.
+
+01:04:24.000 --> 01:04:26.000
+Ukubona LLC: under different situations.
+
+01:04:27.000 --> 01:04:29.000
+Ukubona LLC: No.
+
+01:04:30.000 --> 01:04:34.000
+Ukubona LLC: Why am I saying this? This village.
+
+01:04:34.000 --> 01:04:38.000
+Ukubona LLC: Was beating every year.
+
+01:04:38.000 --> 01:04:39.000
+Ukubona LLC: They were the best.
+
+01:04:40.000 --> 01:04:44.000
+Ukubona LLC: And when the leadership changed.
+
+01:04:44.000 --> 01:04:50.000
+Ukubona LLC: in that group or in that community, things changed also.
+
+01:04:50.000 --> 01:04:58.000
+Ukubona LLC: And is this the same community which was beating other villages every year?
+
+01:04:59.000 --> 01:05:07.000
+Ukubona LLC: They didn't know how, they didn't have a toilet, they didn't have this. What has happened to this group?
+
+01:05:07.000 --> 01:05:11.000
+Ukubona LLC: It is because their values were not attached.
+
+01:05:11.000 --> 01:05:16.000
+Ukubona LLC: as individuals or as groups.
+
+01:05:16.000 --> 01:05:17.000
+Ukubona LLC: Now…
+
+01:05:17.000 --> 01:05:20.000
+Ukubona LLC: They are behaving as if.
+
+01:05:21.000 --> 01:05:27.000
+Ukubona LLC: In this group, there wasn't anybody who knows about the use of a toilet.
+
+01:05:27.000 --> 01:05:28.000
+Ukubona LLC: And.
+
+01:05:29.000 --> 01:05:40.000
+Ukubona LLC: It is because the experts told me, you better… if you want to beat, to be the best, you better do this and this and this and this.
+
+01:05:40.000 --> 01:05:44.000
+Ukubona LLC: And and all they were interested in is.
+
+01:05:44.000 --> 01:05:49.000
+Ukubona LLC: beating, but note the value of having water.
+
+01:05:49.000 --> 01:05:51.000
+Ukubona LLC: A toilet, for example.
+
+01:05:51.000 --> 01:05:53.000
+Ukubona LLC: True.
+
+01:05:53.000 --> 01:05:55.000
+Ukubona LLC: In one village.
+
+01:05:55.000 --> 01:05:57.000
+Ukubona LLC: The group…
+
+01:05:57.000 --> 01:06:02.000
+Ukubona LLC: The village was doing the best in making.
+
+01:06:02.000 --> 01:06:07.000
+Ukubona LLC: In making what? In making good toilets?
+
+01:06:07.000 --> 01:06:18.000
+Ukubona LLC: toilets that are deep enough to go down, so on, but not knowing why a deeper toilet is better than the shallow one.
+
+01:06:18.000 --> 01:06:23.000
+Ukubona LLC: All you wanted was to impress the people from Ginger.
+
+01:06:23.000 --> 01:06:27.000
+Ukubona LLC: that you are really advanced.
+
+01:06:27.000 --> 01:06:40.000
+Ukubona LLC: You have made a 12-foot deep toilet. You are better than those who make only three. But why do you, why is a 12-foot deep toilet?
+
+01:06:40.000 --> 01:06:44.000
+Ukubona LLC: treat toilet better.
+
+01:06:44.000 --> 01:06:46.000
+Ukubona LLC: done one.
+
+01:06:46.000 --> 01:06:48.000
+Ukubona LLC: of three feet.
+
+01:06:48.000 --> 01:06:50.000
+Ukubona LLC: Yeah, sure.
+
+01:06:51.000 --> 01:06:54.000
+Ukubona LLC: There was one who was worse.
+
+01:06:54.000 --> 01:06:59.000
+Ukubona LLC: Always beating the others because.
+
+01:06:59.000 --> 01:07:02.000
+S: Mm-hmm. Mm-hmm. Mm.
+
+01:07:00.000 --> 01:07:02.000
+Ukubona LLC: What?
+
+01:07:02.000 --> 01:07:07.000
+Ukubona LLC: The the the work was very deep. So.
+
+01:07:03.000 --> 01:07:05.000
+S: Thank you.
+
+01:07:07.000 --> 01:07:10.000
+Ukubona LLC: This is the best person.
+
+01:07:11.000 --> 01:07:15.000
+Ukubona LLC: And so another test is used.
+
+01:07:15.000 --> 01:07:18.000
+Ukubona LLC: Can you give us a deep story?
+
+01:07:18.000 --> 01:07:19.000
+Ukubona LLC: Stick.
+
+01:07:19.000 --> 01:07:23.000
+Ukubona LLC: I'm sure people speak.
+
+01:07:19.000 --> 01:07:21.000
+S: Thank you.
+
+01:07:22.000 --> 01:07:24.000
+S: Okay.
+
+01:07:23.000 --> 01:07:28.000
+Ukubona LLC: And when you say, when you put, let us go to your toilet.
+
+01:07:24.000 --> 01:07:26.000
+S: Okay.
+
+01:07:28.000 --> 01:07:36.000
+Ukubona LLC: And I put there the letters and the stick came out without any freezers only.
+
+01:07:36.000 --> 01:07:39.000
+Ukubona LLC: He said, what?
+
+01:07:39.000 --> 01:07:44.000
+Ukubona LLC: This is for competition.
+
+01:07:41.000 --> 01:07:47.000
+S: It's not for you, sir.
+
+01:07:45.000 --> 01:07:54.000
+Ukubona LLC: So, you know, this is, you're concentrating too much on the metrics, on the environment.
+
+01:07:55.000 --> 01:08:04.000
+Ukubona LLC: Focus on the people and what they believe. Our future is at all. They have not been changed at all.
+
+01:07:57.000 --> 01:07:58.000
+Martin: Mm-hmm.
+
+01:07:58.000 --> 01:08:01.000
+Martin: It's like a…
+
+01:08:04.000 --> 01:08:07.000
+Ukubona LLC: But they are beating each year. They are the best.
+
+01:08:07.000 --> 01:08:09.000
+Ukubona LLC: I like that.
+
+01:08:09.000 --> 01:08:14.000
+Martin: There's a parallel about…
+
+01:08:09.000 --> 01:08:11.000
+Ukubona LLC: So.
+
+01:08:14.000 --> 01:08:19.000
+Martin: a leader from Busoga who got into trouble with the British.
+
+01:08:18.000 --> 01:08:20.000
+Ukubona LLC: Uh-huh.
+
+01:08:19.000 --> 01:08:25.000
+Martin: When you said, umbo kuta ko mukono na taireku, ayo kui kirisa, se be!
+
+01:08:23.000 --> 01:08:28.000
+Ukubona LLC: Bye.
+
+01:08:28.000 --> 01:08:40.000
+Ukubona LLC: Charles, your question, Charles, your question has been revolving for like three straight sessions, and I believe it's very deep.
+
+01:08:28.000 --> 01:08:30.000
+Martin: You are!
+
+01:08:40.000 --> 01:08:42.000
+Ukubona LLC: If it is very different.
+
+01:08:40.000 --> 01:08:46.000
+S: Yeah, we we can always come back. We can always come back. But you've you've answered.
+
+01:08:42.000 --> 01:08:44.000
+Ukubona LLC: You should get it, Chris.
+
+01:08:44.000 --> 01:08:54.000
+Ukubona LLC: Yeah, but, but, but I, I really, I want to invite the language AI machine learning because it is, it's literally the same stuff.
+
+01:08:54.000 --> 01:09:04.000
+Ukubona LLC: Uh, when… I don't know how much you have read into what's going on with these, uh, language models, but first of all, there's an adjective, large.
+
+01:09:04.000 --> 01:09:11.000
+Ukubona LLC: Or, if there's a large language model, that means there's a medium size. That means there's a small language model.
+
+01:09:11.000 --> 01:09:18.000
+Ukubona LLC: But actually, there's no universal definition of the boundary of where a small language model.
+
+01:09:18.000 --> 01:09:24.000
+Ukubona LLC: And medium ends or large and even large language models when a new update is released.
+
+01:09:23.000 --> 01:09:25.000
+S: Mm-hmm. Good.
+
+01:09:24.000 --> 01:09:29.000
+Ukubona LLC: When… when ChatGPT releases… oh, this is our latest.
+
+01:09:29.000 --> 01:09:36.000
+Ukubona LLC: Definitely the latest is larger than the previous one. That one is 100% guaranteed, because the larger…
+
+01:09:36.000 --> 01:09:38.000
+Ukubona LLC: The more…
+
+01:09:38.000 --> 01:09:45.000
+Ukubona LLC: factors are being brought into consideration beyond, for instance, just measuring the environment, the latrine.
+
+01:09:45.000 --> 01:09:58.000
+Ukubona LLC: You're expanding the connections that are affecting whichever person or group or individual you're trying to study. As you expand the network of things that affect them.
+
+01:09:45.000 --> 01:09:46.000
+S: Hmm. Okay.
+
+01:09:49.000 --> 01:09:50.000
+S: Mm-hmm.
+
+01:09:54.000 --> 01:09:55.000
+S: Mmm.
+
+01:09:58.000 --> 01:10:02.000
+Ukubona LLC: Uh, you get more intelligence. And purposes. And purposes. You get more intelligence.
+
+01:10:02.000 --> 01:10:04.000
+S: Mm, mm, mm.
+
+01:10:02.000 --> 01:10:18.000
+Ukubona LLC: So, so if you have a model which is, uh, casework and it's looking at an individual's characteristics only, you can improve it by going to finding group, group items. And if, if you have casework and groupwork.
+
+01:10:14.000 --> 01:10:16.000
+S: Absolutely.
+
+01:10:18.000 --> 01:10:22.000
+Ukubona LLC: You can improve by getting community dimensions.
+
+01:10:22.000 --> 01:10:40.000
+Ukubona LLC: Uh, and, and, and so forth, so on and so forth. You can even improve… it could be community work in Rwanda, but if you expand it, it becomes just African community. Uh, that, that could be even more precise, uh, than just Rwanda. Uh, and ex… can keep expanding and, and getting richer.
+
+01:10:29.000 --> 01:10:30.000
+S: Mmm.
+
+01:10:40.000 --> 01:10:43.000
+Ukubona LLC: Uh, intelligence.
+
+01:10:43.000 --> 01:10:45.000
+Ukubona LLC: Yeah, the…
+
+01:10:43.000 --> 01:10:53.000
+S: Yeah, no, it's good, it's good, and this, what you've shown, is even good, but I would love to say, for example, where there is youth, I would like to believe that social work is not just about youth.
+
+01:10:53.000 --> 01:10:59.000
+S: It can be also about other population groups.
+
+01:10:58.000 --> 01:11:01.000
+Ukubona LLC: Vulnerable, but vulnerable.
+
+01:10:58.000 --> 01:10:59.000
+Martin: Yep.
+
+01:10:59.000 --> 01:11:11.000
+S: Uh, so, so, so I just want to make sure that we are having it correct, but what you put there starts to clarify this a little bit more. Uh, yeah. But, uh, we can…
+
+01:11:03.000 --> 01:11:06.000
+Ukubona LLC: Great. Yeah.
+
+01:11:07.000 --> 01:11:09.000
+Ukubona LLC: Sir Charles.
+
+01:11:09.000 --> 01:11:11.000
+Ukubona LLC: Let me show you…
+
+01:11:11.000 --> 01:11:25.000
+Ukubona LLC: No, before we move on, Faithful… I'll show you this book. There are faithful angels, uh, by Daddy's chair, I respect, because I think it touches on what you're saying, uh, that it's not just about youth, but there's something there.
+
+01:11:11.000 --> 01:11:13.000
+S: Yeah. Okay.
+
+01:11:25.000 --> 01:11:30.000
+Ukubona LLC: Unfaithful angels. There's something there because…
+
+01:11:29.000 --> 01:11:31.000
+S: And a fresh orange juice.
+
+01:11:30.000 --> 01:11:37.000
+Ukubona LLC: Yes, I'm trying. Unfaithful angels. I'm pulling it up. This is what it looks like. Can you see?
+
+01:11:37.000 --> 01:11:42.000
+Ukubona LLC: How social work has abandoned its mission, huh? So this is Daddy's chair.
+
+01:11:38.000 --> 01:11:39.000
+S: Mm-hmm.
+
+01:11:42.000 --> 01:11:54.000
+Ukubona LLC: Uh, this is 1996 or something. So, what's unfaithful here is that where the money is, because social workers need salaries and earnings.
+
+01:11:54.000 --> 01:12:02.000
+S: Like doctors, for example, love the plastic surgery business because it makes money. That's understood, yeah.
+
+01:11:54.000 --> 01:11:57.000
+Ukubona LLC: The people with money.
+
+01:11:59.000 --> 01:12:15.000
+Ukubona LLC: Not because it's the most important health problem, but because people with a lot of money want plastic surgery. So same thing with social work. Instead of begging departments of health, of social chief for funding.
+
+01:12:15.000 --> 01:12:20.000
+Ukubona LLC: You can open a clinic for casework, and rich people bring their kids, or whatever.
+
+01:12:20.000 --> 01:12:29.000
+Ukubona LLC: That's what's been happening in in the Us. And so this Harry Speck wrote this book. So those practitioners are.
+
+01:12:29.000 --> 01:12:39.000
+Ukubona LLC: The unfaithful. Because you want vulnerable people. They are departing from. From the vulnerable. They are departing from the mission.
+
+01:12:39.000 --> 01:12:49.000
+Ukubona LLC: of social workers. Which is vulnerable populations. But they are going to those who have the money. Uh-huh. Because of their unfaithful work.
+
+01:12:40.000 --> 01:12:41.000
+S: Yeah.
+
+01:12:49.000 --> 01:13:01.000
+S: Ethical issues. Is this what you swear when people are professional, you swear? Yeah, the oath of the profession.
+
+01:12:55.000 --> 01:12:58.000
+Ukubona LLC: The Hippocratic Oath!
+
+01:13:00.000 --> 01:13:09.000
+Ukubona LLC: That one is, it's in that direction, although it has less to do because medicine doesn't target.
+
+01:13:01.000 --> 01:13:03.000
+S: Yeah, it should be…
+
+01:13:04.000 --> 01:13:06.000
+S: What's your name?
+
+01:13:09.000 --> 01:13:15.000
+Ukubona LLC: uh the vulnerable just I guess the secret because.
+
+01:13:12.000 --> 01:13:23.000
+S: The one person, the person you either think you can't deal with, yeah, but at some point you deal with group diseases. But let me just go back, I hope I've not.
+
+01:13:20.000 --> 01:13:21.000
+Ukubona LLC: Yep.
+
+01:13:22.000 --> 01:13:40.000
+Ukubona LLC: So, Charles, before you come back, I just wanted to argue that faithfulness, the faithful energy is going to the vulnerable. And the youth are just a very classic group of, everyone can agree that they're a vulnerable group as contrasted with an adult.
+
+01:13:39.000 --> 01:13:43.000
+S: Absolutely, absolutely. Like children too, right? Children.
+
+01:13:40.000 --> 01:13:42.000
+Ukubona LLC: Who is welcome to you.
+
+01:13:42.000 --> 01:13:49.000
+Ukubona LLC: Children, yes, children are a vulnerable group. I just thought I could highlight that, but back to you.
+
+01:13:43.000 --> 01:13:47.000
+S: Yeah, I mean, children especially.
+
+01:13:48.000 --> 01:13:54.000
+S: Yeah, because somebody would say children are not youth. But anyway, you know what? Let me just go back to…
+
+01:13:54.000 --> 01:14:00.000
+S: to the issue of the social work and, I mean, the community component, for example, and social work.
+
+01:14:00.000 --> 01:14:01.000
+Ukubona LLC: Hmm.
+
+01:14:00.000 --> 01:14:10.000
+S: Because I would like to make the boundaries between normal social problems, because I'm taking the community as a client, right?
+
+01:14:09.000 --> 01:14:11.000
+Ukubona LLC: Mmhm.
+
+01:14:10.000 --> 01:14:20.000
+S: And I'm assuming social work sorts out problems of the individual, of the group, and now of the community.
+
+01:14:20.000 --> 01:14:31.000
+S: But in terms of relevance for social work, relevance. I mean, everybody else is solving… politicians are solving community problems, and I would like to differentiate a little bit.
+
+01:14:23.000 --> 01:14:24.000
+Ukubona LLC: Okay.
+
+01:14:31.000 --> 01:14:33.000
+Martin: Papua Turkey.
+
+01:14:31.000 --> 01:14:35.000
+S: the typical community problems. I think he talked about values…
+
+01:14:35.000 --> 01:14:48.000
+S: changing values, maybe wrong values, they may be cultural things, but, you know, there are also sociologists and what have you. I just want to have a clear case issue that social work is coming to sort of…
+
+01:14:48.000 --> 01:14:57.000
+S: a problem for the community, for example. But what kind of problems are we? What's the difference between sociology and social work, for example?
+
+01:14:56.000 --> 01:14:58.000
+Ukubona LLC: Oh.
+
+01:14:57.000 --> 01:14:58.000
+Martin: It could, yeah.
+
+01:14:57.000 --> 01:15:14.000
+S: And and there are politicians. There are politicians also sort of social community problems. So I I want to understand typical typical issues that social work addresses for the community, for example, because we are trying to differentiate some of these groupings. And as you can see, I'm struggling with.
+
+01:15:02.000 --> 01:15:04.000
+Ukubona LLC: What's the difference?
+
+01:15:14.000 --> 01:15:28.000
+S: Who are we talking about? Because the clients at the human level is the child, is the youth in between the adolescent and youth group. People can be in some countries, youth extend even to 45.
+
+01:15:14.000 --> 01:15:15.000
+Ukubona LLC: Oh.
+
+01:15:28.000 --> 01:15:43.000
+S: Uh, then, but, uh, you know, so it's a huge group in that they're also older people too, you know, uh, so I like these other clarifications, but I just want to, in terms of relevance of social work and whether social work is still relevant now because.
+
+01:15:34.000 --> 01:15:35.000
+Ukubona LLC: No.
+
+01:15:43.000 --> 01:15:45.000
+S: I'm not so sure.
+
+01:15:45.000 --> 01:15:51.000
+S: The current setup of things, I really want to hear it from that a little bit more.
+
+01:15:48.000 --> 01:15:55.000
+Ukubona LLC: I think I think that's a very nice question. Let me give you one.
+
+01:15:56.000 --> 01:16:00.000
+Ukubona LLC: Observation, which might help.
+
+01:16:00.000 --> 01:16:03.000
+Ukubona LLC: Clarify matters even further.
+
+01:16:04.000 --> 01:16:07.000
+Ukubona LLC: When you ask what are social workers?
+
+01:16:08.000 --> 01:16:10.000
+Ukubona LLC: What are they doing?
+
+01:16:10.000 --> 01:16:19.000
+Ukubona LLC: differently. How do they distinguish? How are they performing differently from. Politician and sociologist.
+
+01:16:19.000 --> 01:16:23.000
+Ukubona LLC: The important thing here is the purpose.
+
+01:16:25.000 --> 01:16:30.000
+Ukubona LLC: Social work is defined as helping professionally.
+
+01:16:32.000 --> 01:16:34.000
+S: Mm-hmm.
+
+01:16:33.000 --> 01:16:36.000
+Ukubona LLC: Therefore you are to ask yourself.
+
+01:16:37.000 --> 01:16:41.000
+Ukubona LLC: In what they are, in what way are they helping?
+
+01:16:44.000 --> 01:16:47.000
+Ukubona LLC: They are helping for professionals.
+
+01:16:47.000 --> 01:16:52.000
+Ukubona LLC: They help to do what they help to do what you can't do.
+
+01:16:52.000 --> 01:16:58.000
+Ukubona LLC: If you can do it, then they don't need it. So agency.
+
+01:16:57.000 --> 01:17:03.000
+Martin: So, that is social work, one of a number of helping professions.
+
+01:16:58.000 --> 01:16:59.000
+Ukubona LLC: But yeah.
+
+01:17:03.000 --> 01:17:18.000
+Ukubona LLC: Is social work one of a number of helping professions? Yes. Charles mentioned sociology and politician. It's not a helping profession. It's in no way. It's a science. It's a science. And a politician?
+
+01:17:06.000 --> 01:17:09.000
+Martin: Thank you.
+
+01:17:16.000 --> 01:17:18.000
+S: Mmhm.
+
+01:17:18.000 --> 01:17:29.000
+Ukubona LLC: Politicians are experts.
+
+01:17:25.000 --> 01:17:28.000
+S: Oh, boy.
+
+01:17:25.000 --> 01:17:26.000
+Martin: Bye-bye.
+
+01:17:27.000 --> 01:17:31.000
+Martin: That's a micro level, um…
+
+01:17:30.000 --> 01:17:31.000
+S: Okay.
+
+01:17:31.000 --> 01:17:42.000
+Martin: A counselor or a psychiatrist, would you say that that is a helping profession, but at a micro level?
+
+01:17:39.000 --> 01:17:57.000
+Ukubona LLC: Yes. Case work, Jim, you're calling it micro, but it's case work. If it is not working, can you help him out of this situation? So that would be case work. What case work do you use? Case work. You may use case work. Or group work.
+
+01:17:50.000 --> 01:17:52.000
+Martin: Okay.
+
+01:17:57.000 --> 01:18:00.000
+Ukubona LLC: Oh, even the community itself.
+
+01:17:57.000 --> 01:17:59.000
+Martin: Thank you.
+
+01:18:00.000 --> 01:18:05.000
+Ukubona LLC: Oh, that's a nice one. Jay, do you know Alcoholics Anonymous?
+
+01:18:05.000 --> 01:18:07.000
+Martin: Here.
+
+01:18:05.000 --> 01:18:11.000
+Ukubona LLC: I think that's probably the most famous group, group work.
+
+01:18:06.000 --> 01:18:10.000
+S: Yeah, yeah, yeah, yeah, yeah, those.
+
+01:18:07.000 --> 01:18:08.000
+Martin: Yeah.
+
+01:18:10.000 --> 01:18:13.000
+S: Those are the group work.
+
+01:18:11.000 --> 01:18:15.000
+Ukubona LLC: That's a group work. That's a famous one. Yeah.
+
+01:18:14.000 --> 01:18:28.000
+Martin: Now there is a broad overarching term that we use. I know social work is now a profession. Daddy, is the term counselor, a counselor, just a broad term?
+
+01:18:28.000 --> 01:18:30.000
+Ukubona LLC: It's a broad…
+
+01:18:28.000 --> 01:18:32.000
+Martin: Time encapsulates social buffer.
+
+01:18:30.000 --> 01:18:37.000
+Ukubona LLC: By social work. Casework. By social work as in general.
+
+01:18:38.000 --> 01:18:45.000
+Ukubona LLC: What was the question? Is it a broad term? Yes, it is a term.
+
+01:18:43.000 --> 01:18:47.000
+Martin: Counseling, counseling, visa, visa, sure.
+
+01:18:46.000 --> 01:18:48.000
+Ukubona LLC: Better be casework.
+
+01:18:48.000 --> 01:18:55.000
+Ukubona LLC: casework. If you, if your approach is more effective.
+
+01:18:55.000 --> 01:19:01.000
+Ukubona LLC: When you're handling the person you are handling as an individual.
+
+01:19:01.000 --> 01:19:02.000
+Martin: Yes.
+
+01:19:01.000 --> 01:19:16.000
+Ukubona LLC: But it may not be effective, but it will still be cancelling. It doesn't have to be effective. No, that is why it is being chosen for that purpose. But there could be incompetence also. It depends somehow where you are using it.
+
+01:19:11.000 --> 01:19:12.000
+Martin: Yep.
+
+01:19:17.000 --> 01:19:19.000
+Ukubona LLC: And the limits of a profession.
+
+01:19:19.000 --> 01:19:20.000
+Ukubona LLC: And.
+
+01:19:20.000 --> 01:19:27.000
+Martin: Yeah, Kadi, we don't throw away the baby with the bathwater. When surgeon messes up an operation, we do.
+
+01:19:26.000 --> 01:19:31.000
+Ukubona LLC: But what I want you to take note of.
+
+01:19:32.000 --> 01:19:37.000
+Ukubona LLC: Is that, um, there's an educational element.
+
+01:19:37.000 --> 01:19:41.000
+Ukubona LLC: in the work of social workers.
+
+01:19:42.000 --> 01:19:49.000
+Ukubona LLC: Your client should know why he's doing what he's doing. If you omit that part.
+
+01:19:49.000 --> 01:20:05.000
+Ukubona LLC: That's why you have this person who has a 12-foot deep. It's a completely useless metric. He's not using it. He wants to beat all the others. My toilet is the deepest.
+
+01:20:05.000 --> 01:20:07.000
+Ukubona LLC: The deepest…
+
+01:20:06.000 --> 01:20:07.000
+Martin: Thank you.
+
+01:20:07.000 --> 01:20:22.000
+Ukubona LLC: Deepest for what? When you put a toilet there to see how much he uses it, it becomes a bag empty, meaning that he's using that deep toilet. Yes, yes. Do you get it?
+
+01:20:10.000 --> 01:20:11.000
+Martin: Okay.
+
+01:20:16.000 --> 01:20:18.000
+Martin: Good.
+
+01:20:21.000 --> 01:20:33.000
+Martin: Like, when we moved to the Indian subcontinent, one of the biggest problems they found in Delhi was just the sheer number of snakes, specifically cobras.
+
+01:20:33.000 --> 01:20:38.000
+Martin: So, the… the Viceroy came up with an award.
+
+01:20:38.000 --> 01:20:50.000
+Martin: where they were paying money to Indians who were able to bring to the administration dead snakes. There was money for each dead cobra.
+
+01:20:50.000 --> 01:20:57.000
+Martin: you came with. So, quite understandably, the Indians started breeding snakes, cobras.
+
+01:20:56.000 --> 01:21:10.000
+S: I thought, I thought you were going to say they are disseminated, like they would get finished. You said they started reading them this, like, totally the opposite reaction.
+
+01:21:03.000 --> 01:21:04.000
+Martin: Brilliant.
+
+01:21:06.000 --> 01:21:08.000
+Martin: Expected.
+
+01:21:09.000 --> 01:21:11.000
+Ukubona LLC: You just forget that you should do it.
+
+01:21:09.000 --> 01:21:18.000
+Martin: And when the British authorities go to learn about this, they were thrilled that they stopped giving money for that.
+
+01:21:18.000 --> 01:21:24.000
+Martin: So what the Indians did out of anger, they just released all the cobras they had breeded.
+
+01:21:24.000 --> 01:21:28.000
+Ukubona LLC: Social worker and the people are employing him.
+
+01:21:28.000 --> 01:21:34.000
+Ukubona LLC: of the reason why they are intervening in a situation.
+
+01:21:29.000 --> 01:21:31.000
+S: Okay.
+
+01:21:32.000 --> 01:21:33.000
+S: Okay.
+
+01:21:35.000 --> 01:21:40.000
+Ukubona LLC: Is does the method work to achieve that purpose?
+
+01:21:40.000 --> 01:21:43.000
+Ukubona LLC: Now you want to teach people about it.
+
+01:21:43.000 --> 01:21:46.000
+Ukubona LLC: About health.
+
+01:21:47.000 --> 01:21:50.000
+Ukubona LLC: And that the best she went to her.
+
+01:21:50.000 --> 01:21:53.000
+Ukubona LLC: is to teach people.
+
+01:21:53.000 --> 01:21:55.000
+Ukubona LLC: to have latrines.
+
+01:21:55.000 --> 01:22:03.000
+Ukubona LLC: And why should they have batteries? How does that help? That issue is not going into.
+
+01:22:03.000 --> 01:22:12.000
+Ukubona LLC: by some interference. Others say unless you tell the person why he's having a deep.
+
+01:22:12.000 --> 01:22:16.000
+Ukubona LLC: And they portray that you're wasting your time.
+
+01:22:16.000 --> 01:22:21.000
+Ukubona LLC: He will be pursuing something else where which is being rewarded.
+
+01:22:21.000 --> 01:22:26.000
+Ukubona LLC: And this case, the village which has the deepest.
+
+01:22:26.000 --> 01:22:38.000
+Ukubona LLC: The deepest what? The deepest toilet is being rewarded and it doesn't know why it is being rewarded.
+
+01:22:38.000 --> 01:22:45.000
+Ukubona LLC: Unless they know it is important to have a deep toilet in the home.
+
+01:22:39.000 --> 01:22:41.000
+S: Yep.
+
+01:22:46.000 --> 01:22:48.000
+Ukubona LLC: But you're with me.
+
+01:22:46.000 --> 01:22:48.000
+S: Sorry, what?
+
+01:22:49.000 --> 01:22:54.000
+S: I want to follow up on that point, Daddy, that you are saying, because.
+
+01:22:49.000 --> 01:22:51.000
+Ukubona LLC: Sure.
+
+01:22:52.000 --> 01:22:53.000
+Ukubona LLC: Yes, yes.
+
+01:22:55.000 --> 01:23:00.000
+S: It's now in the quality of what you do, like, the difference is in…
+
+01:23:00.000 --> 01:23:07.000
+S: What issues, what are the foundational issues or causal issues that then you address as a social worker?
+
+01:23:07.000 --> 01:23:14.000
+S: We've finished the broad categorizations of groups, community, and staff.
+
+01:23:14.000 --> 01:23:21.000
+S: But now, the difference is in the deep diving into what exactly.
+
+01:23:21.000 --> 01:23:26.000
+S: The structural issues that are dealt with by a social worker.
+
+01:23:26.000 --> 01:23:37.000
+S: uh, as different from anybody else, you know, like, what, uh, uh, uh, the values, or, uh… I mean, there's some foundational things that he's trying to explain right there.
+
+01:23:37.000 --> 01:23:47.000
+S: I would like to understand a little bit more, because that's what kind of provides a difference, because some of this work is done by a lot of other people who may not necessarily call themselves social workers.
+
+01:23:45.000 --> 01:23:52.000
+Ukubona LLC: Why? Unless the people know why they are doing what they are doing, you're wasting your time.
+
+01:23:53.000 --> 01:23:55.000
+Ukubona LLC: It is that one.
+
+01:23:53.000 --> 01:23:58.000
+S: Yeah, but other people also do… Yeah, but other professions also…
+
+01:23:58.000 --> 01:24:03.000
+S: I'm I'm I'm really I don't know. I don't know how I can put it.
+
+01:24:01.000 --> 01:24:16.000
+Ukubona LLC: So there's something called an objective function or an objective, because everything we're describing is engineering. As long as you're trying to solve a problem.
+
+01:24:16.000 --> 01:24:31.000
+Ukubona LLC: You have an engineering problem. Engineers in formal sense have to have an objective function to reduce this or reduce that. You can achieve your objectives, but if you have articulated a very bad objective.
+
+01:24:31.000 --> 01:24:34.000
+Ukubona LLC: Like, uh, the depth of a…
+
+01:24:34.000 --> 01:24:39.000
+Ukubona LLC: of a lantern. If… if… if you have formulated a bad objective.
+
+01:24:39.000 --> 01:24:45.000
+Ukubona LLC: Uh, then you'd solve your engineering problem, but, uh, the objective was bad.
+
+01:24:45.000 --> 01:24:52.000
+Ukubona LLC: Because it can be game. But because you didn't explain why. You didn't, yeah. The why aspect was left out.
+
+01:24:53.000 --> 01:24:54.000
+Ukubona LLC: Okay.
+
+01:24:53.000 --> 01:25:04.000
+S: But what would be the range? What would be the menu of things you are looking at? For example, if I have a client, an individual, what would be the menu of things I would be looking at?
+
+01:25:04.000 --> 01:25:10.000
+S: Of course, I would say one of those is why is this person in this situation? Absolutely.
+
+01:25:10.000 --> 01:25:20.000
+S: What is the range of the model of things that I would be looking at, the possibilities of things I would have to address in this issue of case management?
+
+01:25:20.000 --> 01:25:23.000
+Ukubona LLC: Yeah, the…
+
+01:25:24.000 --> 01:25:29.000
+Ukubona LLC: What makes social work and subjects like it?
+
+01:25:29.000 --> 01:25:31.000
+Ukubona LLC: Really tricky.
+
+01:25:31.000 --> 01:25:33.000
+Ukubona LLC: is the…
+
+01:25:34.000 --> 01:25:38.000
+Ukubona LLC: is the genuineness.
+
+01:25:38.000 --> 01:25:40.000
+Ukubona LLC: All the people involved.
+
+01:25:41.000 --> 01:25:42.000
+Ukubona LLC: For example…
+
+01:25:44.000 --> 01:25:49.000
+Ukubona LLC: the person who is teaching people that they should have deeper.
+
+01:25:49.000 --> 01:25:57.000
+Ukubona LLC: Latrines. Latrines. He's not being faithful. He knows the dimension that will be examined.
+
+01:25:57.000 --> 01:26:01.000
+Ukubona LLC: To see who is performing better than the others.
+
+01:26:01.000 --> 01:26:03.000
+Ukubona LLC: He knows the deeper.
+
+01:26:03.000 --> 01:26:06.000
+Ukubona LLC: The tighter the better.
+
+01:26:06.000 --> 01:26:08.000
+Ukubona LLC: and the more marks.
+
+01:26:08.000 --> 01:26:10.000
+Ukubona LLC: And the more you will win.
+
+01:26:10.000 --> 01:26:20.000
+Ukubona LLC: But why, why, why deeper toilet is better than a shallow one is left up of consideration.
+
+01:26:20.000 --> 01:26:22.000
+Ukubona LLC: Oh.
+
+01:26:23.000 --> 01:26:25.000
+Ukubona LLC: We used to go to.
+
+01:26:25.000 --> 01:26:29.000
+Ukubona LLC: Ah ah tonight I mean to.
+
+01:26:31.000 --> 01:26:34.000
+Ukubona LLC: What is this place? Ethiopia.
+
+01:26:35.000 --> 01:26:37.000
+Ukubona LLC: And, uh…
+
+01:26:37.000 --> 01:26:40.000
+Ukubona LLC: We were focusing more on.
+
+01:26:40.000 --> 01:26:44.000
+Ukubona LLC: on setting up toilets.
+
+01:26:44.000 --> 01:26:48.000
+Ukubona LLC: and putting a house on them.
+
+01:26:48.000 --> 01:27:03.000
+Ukubona LLC: And then these people would laugh. These white people, they were calling us. White people. Yes, you are. How can you build a house on your bean? On what? On poo.
+
+01:27:03.000 --> 01:27:13.000
+Ukubona LLC: On the pool. You really have to house on this.
+
+01:27:05.000 --> 01:27:07.000
+S: Mm-hmm. Mm-hmm.
+
+01:27:07.000 --> 01:27:08.000
+S: Mm-hmm.
+
+01:27:13.000 --> 01:27:23.000
+Ukubona LLC: What a fool. That comes because you told people to do something without giving you the why aspect.
+
+01:27:24.000 --> 01:27:33.000
+Ukubona LLC: and, and even contrasting those homes where there are genuine proper toilets.
+
+01:27:33.000 --> 01:27:38.000
+Ukubona LLC: By showing the consequence of not having.
+
+01:27:38.000 --> 01:27:43.000
+Ukubona LLC: A proper toilet. If you could actually go through this.
+
+01:27:43.000 --> 01:27:45.000
+Ukubona LLC: People know.
+
+01:27:45.000 --> 01:27:48.000
+Ukubona LLC: would be more vigorous.
+
+01:27:48.000 --> 01:27:56.000
+Ukubona LLC: In understanding you, and trying to understand you, because they know the consequence of not doing what you are.
+
+01:27:56.000 --> 01:27:58.000
+Ukubona LLC: Preaching. Hmm.
+
+01:27:58.000 --> 01:28:04.000
+Ukubona LLC: They must know the consequence of ignoring your goal.
+
+01:28:04.000 --> 01:28:08.000
+Ukubona LLC: If you know how to do this, this is what you get.
+
+01:28:09.000 --> 01:28:23.000
+Ukubona LLC: That kind of thing is left out in many social work approaches, especially when they adopt competitions. Yes, yes, yes. Now the objective changes.
+
+01:28:23.000 --> 01:28:27.000
+Ukubona LLC: from helping people out of a problem.
+
+01:28:27.000 --> 01:28:34.000
+Ukubona LLC: to enabling people to win a certain prize. They call it gaming.
+
+01:28:33.000 --> 01:28:35.000
+S: Oh, okay, okay.
+
+01:28:35.000 --> 01:28:50.000
+Ukubona LLC: That's gaming, because a game is something with an objective and can therefore be gamed, like Manchester City has done for the last 10 years. They gamed.
+
+01:28:36.000 --> 01:28:39.000
+S: Mm-hmm. Mm-hmm.
+
+01:28:49.000 --> 01:28:50.000
+S: Yes.
+
+01:28:50.000 --> 01:28:56.000
+Ukubona LLC: In general terms, it is important.
+
+01:28:51.000 --> 01:28:52.000
+S: I…
+
+01:28:56.000 --> 01:28:59.000
+Ukubona LLC: But the people you are trying to help.
+
+01:28:59.000 --> 01:29:02.000
+Ukubona LLC: You give them a method.
+
+01:29:02.000 --> 01:29:14.000
+Ukubona LLC: And why that method is better than another should come out. Justify. It should come out to motivate them to do what you want.
+
+01:29:14.000 --> 01:29:16.000
+Ukubona LLC: are preaching. Hmm.
+
+01:29:16.000 --> 01:29:24.000
+Ukubona LLC: If they don't know why they should do that, you're wasting your time. As soon as you come out of sight.
+
+01:29:24.000 --> 01:29:30.000
+Ukubona LLC: They will continue with the old method. And there are many examples.
+
+01:29:30.000 --> 01:29:33.000
+Ukubona LLC: Uh, when it comes, for example, to…
+
+01:29:34.000 --> 01:29:45.000
+Ukubona LLC: Community work. One example of a community work project is the one of sinking a well.
+
+01:29:45.000 --> 01:29:48.000
+Ukubona LLC: I wear a village wear.
+
+01:29:48.000 --> 01:29:50.000
+Ukubona LLC: Mm-hmm. Mm-hmm. And, uh…
+
+01:29:51.000 --> 01:29:58.000
+Ukubona LLC: People don't know why a deeper well is better than the shallow one. Mm.
+
+01:29:59.000 --> 01:30:05.000
+Ukubona LLC: So, one example, case example was…
+
+01:30:05.000 --> 01:30:11.000
+Ukubona LLC: People were told how to to sink a good whale.
+
+01:30:11.000 --> 01:30:14.000
+Ukubona LLC: And and what it would do.
+
+01:30:14.000 --> 01:30:16.000
+Ukubona LLC: It will do.
+
+01:30:16.000 --> 01:30:25.000
+Ukubona LLC: Protect people against faces and and the disease the diseases that form that so.
+
+01:30:25.000 --> 01:30:26.000
+Ukubona LLC: Oh.
+
+01:30:29.000 --> 01:30:33.000
+Ukubona LLC: These people were able to, they were convinced.
+
+01:30:33.000 --> 01:30:35.000
+Ukubona LLC: Or rather they were.
+
+01:30:35.000 --> 01:30:37.000
+Ukubona LLC: I persuaded.
+
+01:30:37.000 --> 01:30:40.000
+Ukubona LLC: To have a deeper what?
+
+01:30:40.000 --> 01:30:42.000
+Ukubona LLC: And people will.
+
+01:30:42.000 --> 01:30:45.000
+Ukubona LLC: And protected.
+
+01:30:45.000 --> 01:30:47.000
+Ukubona LLC: Birth.
+
+01:30:47.000 --> 01:30:50.000
+Ukubona LLC: They had other ways of looking at things.
+
+01:30:50.000 --> 01:30:52.000
+Ukubona LLC: Hey.
+
+01:30:54.000 --> 01:30:59.000
+Ukubona LLC: They treat this kind of well when they go.
+
+01:30:57.000 --> 01:30:58.000
+Martin: Thank you.
+
+01:30:58.000 --> 01:31:00.000
+Martin: Excuse me?
+
+01:31:00.000 --> 01:31:04.000
+Ukubona LLC: They will do what? They will draw me into it.
+
+01:31:04.000 --> 01:31:15.000
+Ukubona LLC: So they, they against these deep, deep wells. Interesting. So, and that is, you do not go systematically.
+
+01:31:16.000 --> 01:31:20.000
+Ukubona LLC: from why people are having a diarrhea.
+
+01:31:22.000 --> 01:31:25.000
+Ukubona LLC: Wow, people.
+
+01:31:22.000 --> 01:31:24.000
+S: Okay, I'm with you.
+
+01:31:25.000 --> 01:31:32.000
+Ukubona LLC: who have better welfare are not having any diarrhea in their area.
+
+01:31:32.000 --> 01:31:35.000
+Ukubona LLC: And because.
+
+01:31:35.000 --> 01:31:36.000
+Ukubona LLC: Do what?
+
+01:31:36.000 --> 01:31:39.000
+Ukubona LLC: because they have better warehouses.
+
+01:31:40.000 --> 01:31:48.000
+Ukubona LLC: And that is why they're doing better. But this man here wants our children to.
+
+01:31:48.000 --> 01:31:54.000
+Ukubona LLC: Drone. That's just the objective. The objective.
+
+01:31:54.000 --> 01:31:55.000
+S: Mm, mm-hmm.
+
+01:31:55.000 --> 01:32:02.000
+Ukubona LLC: It's what? It's because of the quality of their work.
+
+01:32:02.000 --> 01:32:05.000
+Ukubona LLC: of the over the water they drink.
+
+01:32:05.000 --> 01:32:09.000
+Ukubona LLC: And if you construct the right type.
+
+01:32:09.000 --> 01:32:11.000
+Ukubona LLC: Overwhelmed.
+
+01:32:11.000 --> 01:32:26.000
+Ukubona LLC: You will have less and less problem with diarrhea. This has come out from their own observations. You compare one village which has tried to do the right thing.
+
+01:32:27.000 --> 01:32:33.000
+Ukubona LLC: Mm-Hmm. And also those with, or I'm just doing it to, to.
+
+01:32:28.000 --> 01:32:29.000
+S: Yeah.
+
+01:32:33.000 --> 01:32:36.000
+Ukubona LLC: Please the white man. Yes.
+
+01:32:36.000 --> 01:32:40.000
+S: Yeah. Okay. One thing then to…
+
+01:32:39.000 --> 01:32:43.000
+Ukubona LLC: What I think is the why, the why aspect.
+
+01:32:43.000 --> 01:32:45.000
+Martin: Yeah.
+
+01:32:43.000 --> 01:32:53.000
+Ukubona LLC: That tends to be left out. Yeah. In the community, in social work interventions because it is normally sophisticated.
+
+01:32:53.000 --> 01:32:59.000
+Ukubona LLC: And there are very many factors. There are many factors. Charles.
+
+01:32:59.000 --> 01:33:09.000
+S: Yeah, no, I think you've said something important, but also the complementary role of social work to other professional or other services becomes very clear.
+
+01:33:09.000 --> 01:33:16.000
+S: Because if you're going to deliver a service, whether it's educational service, whether you're going to provide a health service, whether you're going to provide…
+
+01:33:16.000 --> 01:33:27.000
+S: the fact that, you know, I think it's another factor that needs… because what you're saying, Daddy, is there's another example you gave, maybe you've forgotten, but I think you were in Karamoja. There were the Karamojongs.
+
+01:33:27.000 --> 01:33:34.000
+S: Tended to drink very dirty water, and they preferred it even when they put a borehole nearby.
+
+01:33:33.000 --> 01:33:35.000
+Ukubona LLC: Thank you.
+
+01:33:34.000 --> 01:33:37.000
+S: The actual, the actual abandoned the borehole.
+
+01:33:37.000 --> 01:33:53.000
+S: And continue using this water where the cows are pissing. On one hand, you see the cows are actually polluting the same water on one part, but the same water is the one being picked to be taken. On one part, they are using the same water for washing.
+
+01:33:43.000 --> 01:33:45.000
+Ukubona LLC: Yeah, I love you.
+
+01:33:53.000 --> 01:34:00.000
+S: And they are picking… one group is picking the same water to go and drink. So the district medical officer.
+
+01:34:00.000 --> 01:34:08.000
+S: decided, you know, the best thing to do was to bring some kind of soap. I think there was a treatment for the water. They just drop it in the…
+
+01:34:07.000 --> 01:34:09.000
+Ukubona LLC: Oh.
+
+01:34:07.000 --> 01:34:09.000
+Martin: Thank you.
+
+01:34:08.000 --> 01:34:23.000
+S: in the well, because they realized that the borehole was not helpful. Of course, later they discovered the borehole was totally neglected. It was there, but nobody was going there. I think there was an issue of a bit of the water not testing well. I think it was a little bit of…
+
+01:34:16.000 --> 01:34:19.000
+Ukubona LLC: Wow.
+
+01:34:23.000 --> 01:34:26.000
+S: But then there were issues, they continued with the other one.
+
+01:34:23.000 --> 01:34:33.000
+Ukubona LLC: I had no flavor. I had no flavor. I can't empathize with them.
+
+01:34:27.000 --> 01:34:28.000
+S: Yep.
+
+01:34:31.000 --> 01:34:38.000
+S: They had to treat the water, they had to bring some soap, some soapy things that they drop in the water to treat it.
+
+01:34:38.000 --> 01:34:43.000
+Ukubona LLC: Uh, in the last analysis, we are talking about the why.
+
+01:34:43.000 --> 01:34:48.000
+Ukubona LLC: Unless that one sinks. Yeah. Yeah.
+
+01:34:48.000 --> 01:34:50.000
+Martin: Fair enough.
+
+01:34:48.000 --> 01:34:52.000
+Ukubona LLC: The aspect of your intervention.
+
+01:34:52.000 --> 01:34:53.000
+Martin: Yeah.
+
+01:34:52.000 --> 01:34:55.000
+Ukubona LLC: People need to know why you're doing.
+
+01:34:55.000 --> 01:34:59.000
+Ukubona LLC: Oh, you are recommending this rather than that.
+
+01:34:59.000 --> 01:35:01.000
+Martin: Yeah.
+
+01:34:59.000 --> 01:35:13.000
+Ukubona LLC: unless they get it, you're wasting your time. Because you… they resume with their old one. Old practices. And this is very important, because the why in… in subjects…
+
+01:35:02.000 --> 01:35:04.000
+Martin: Yeah.
+
+01:35:07.000 --> 01:35:08.000
+Martin: You're good.
+
+01:35:09.000 --> 01:35:11.000
+Martin: I'm not…
+
+01:35:11.000 --> 01:35:14.000
+Martin: I, I have one, huh?
+
+01:35:13.000 --> 01:35:16.000
+Ukubona LLC: Oh. We'll catch up.
+
+01:35:14.000 --> 01:35:31.000
+S: Yeah, Joni wants to run. Joni wants to run. Just before Joni goes, can we say that once we, because I think we needed to clarify social work, the next stage would be for us to look a little bit into how this is organized in a practical and applicable way.
+
+01:35:15.000 --> 01:35:16.000
+Martin: Okay.
+
+01:35:16.000 --> 01:35:18.000
+Ukubona LLC: Sure, sure.
+
+01:35:19.000 --> 01:35:20.000
+Ukubona LLC: Yeah.
+
+01:35:19.000 --> 01:35:20.000
+Martin: Mm-hmm.
+
+01:35:24.000 --> 01:35:25.000
+Martin: Okay.
+
+01:35:31.000 --> 01:35:49.000
+S: As I want to go back really to the department, because there are individuals that we know, like that lady from Ghana, there was a person who took over after you in the social work department. There was the way the social work department was organized around these professional things that we've just been discussing.
+
+01:35:31.000 --> 01:35:32.000
+Martin: Yes.
+
+01:35:34.000 --> 01:35:36.000
+Ukubona LLC: Yeah, yeah, yeah.
+
+01:35:42.000 --> 01:35:44.000
+Ukubona LLC: Yeah.
+
+01:35:46.000 --> 01:35:47.000
+Ukubona LLC: Okay.
+
+01:35:49.000 --> 01:35:54.000
+S: There has to be some organizational way because I don't imagine everybody was teaching the same thing.
+
+01:35:54.000 --> 01:35:55.000
+Ukubona LLC: Yeah.
+
+01:35:54.000 --> 01:36:02.000
+S: And then subsequently the choices on, you know, even the PhD document is about butamira, I think.
+
+01:36:02.000 --> 01:36:09.000
+S: I need to understand what the angle was being passed. There is the application now, so we've dealt with this.
+
+01:36:09.000 --> 01:36:15.000
+S: conceptual setup of social work, but I think at some point we'll be going back to the life.
+
+01:36:11.000 --> 01:36:12.000
+Martin: Thank you.
+
+01:36:15.000 --> 01:36:17.000
+Martin: Thank you very much. Bye.
+
+01:36:15.000 --> 01:36:20.000
+S: The practical life, the friends, the people, and the dynamics in the office and everything else.
+
+01:36:16.000 --> 01:36:18.000
+Ukubona LLC: Bye.
+
+01:36:20.000 --> 01:36:26.000
+Martin: And before we go, we'll have to also, uh, coax Daddy a bit to tell us about…
+
+01:36:20.000 --> 01:36:22.000
+Ukubona LLC: I know.
+
+01:36:26.000 --> 01:36:33.000
+Martin: the value proposition and experience of Nsami because Nsami was.
+
+01:36:31.000 --> 01:36:33.000
+Ukubona LLC: Oh, bye-bye, Jim.
+
+01:36:33.000 --> 01:36:35.000
+Martin: It's called Insami.
+
+01:36:33.000 --> 01:36:35.000
+S: In some easy.
+
+01:36:35.000 --> 01:36:40.000
+Martin: And Samizi was the main social worker.
+
+01:36:37.000 --> 01:36:39.000
+S: So show up.
+
+01:36:40.000 --> 01:36:50.000
+Martin: uh, training kind of center, or where they were churning out, really, the profession of the field. So, maybe when we have…
+
+01:36:44.000 --> 01:36:46.000
+Ukubona LLC: Ah, I…
+
+01:36:47.000 --> 01:36:50.000
+S: Now it's the military command.
+
+01:36:50.000 --> 01:36:56.000
+Martin: Eddie will be sharing his insights about.
+
+01:36:56.000 --> 01:37:11.000
+Martin: We'll be probing you, Daddy, to tell us a bit about your reflections about Nsamizi and how the graduates from Nsamizi, what they have been able to do as they are deployed in society.
+
+01:37:13.000 --> 01:37:32.000
+Ukubona LLC: No, not now. I think, uh, we're just… we're capturing these as future questions that are going to come. Imagine. Uh, yeah, we're not asking it now. I will ask it in the coming meetings. I think that's very nice that we're sharpening ourselves for the doctoral-level phase.
+
+01:37:15.000 --> 01:37:18.000
+S: Not now, that's the next stage.
+
+01:37:31.000 --> 01:37:34.000
+S: Yes, exactly.
+
+01:37:32.000 --> 01:37:41.000
+Ukubona LLC: I wanted to make one comment before Johnny leaves. Daddy has kept on answering the same thing every time Charles is asked, the why, the why.
+
+01:37:33.000 --> 01:37:35.000
+Martin: Yes.
+
+01:37:40.000 --> 01:37:41.000
+Martin: The what?
+
+01:37:40.000 --> 01:37:42.000
+S: Dubai, yeah, Dubai.
+
+01:37:41.000 --> 01:37:50.000
+Ukubona LLC: So, this one I picked from a statistics professor in my graduate school. Uh, the Y in physics is typically 1.
+
+01:37:50.000 --> 01:38:03.000
+Ukubona LLC: Why did the apple fall from the tree? The answer is gravity. But when you move to biology, the answers explode in numbers. It could be a certain gene.
+
+01:37:56.000 --> 01:37:57.000
+Martin: Mm.
+
+01:38:03.000 --> 01:38:15.000
+Ukubona LLC: uh, a certain, uh, psychological thing, a certain social relationship. When you go to social work, they… they explode to thousands. The whys.
+
+01:38:07.000 --> 01:38:08.000
+S: Mm-hmm.
+
+01:38:14.000 --> 01:38:15.000
+Martin: Anything else?
+
+01:38:14.000 --> 01:38:17.000
+S: Yes. So many.
+
+01:38:15.000 --> 01:38:19.000
+Ukubona LLC: There will never be a one way in social work.
+
+01:38:15.000 --> 01:38:17.000
+Martin: Yep.
+
+01:38:18.000 --> 01:38:22.000
+S: Yeah, there are many, yeah.
+
+01:38:19.000 --> 01:38:21.000
+Ukubona LLC: Uh, never saw…
+
+01:38:20.000 --> 01:38:21.000
+Martin: Yep.
+
+01:38:21.000 --> 01:38:25.000
+Ukubona LLC: So so that has less to do with.
+
+01:38:22.000 --> 01:38:23.000
+S: Exactly.
+
+01:38:25.000 --> 01:38:39.000
+Ukubona LLC: the ability of the social workers is just a subject matter which is getting more unwieldy. Yet the physicists… the physicists are not smart. They just have a subject matter which allows one explanation.
+
+01:38:39.000 --> 01:38:44.000
+S: Yeah, and that's and that's why I'm saying that I need to understand the model.
+
+01:38:40.000 --> 01:38:41.000
+Ukubona LLC: Uh, and…
+
+01:38:41.000 --> 01:38:46.000
+Ukubona LLC: Yeah.
+
+01:38:44.000 --> 01:38:49.000
+S: For the model, the model for the model for tackling such a big.
+
+01:38:49.000 --> 01:38:50.000
+Ukubona LLC: Yeah. Okay.
+
+01:38:50.000 --> 01:38:59.000
+S: issue, huge range of things. You have to have a model and a structured approach. And it's that structure I'm struggling to get, which I'm not yet.
+
+01:38:54.000 --> 01:38:56.000
+Ukubona LLC: I, I, I.
+
+01:38:56.000 --> 01:39:14.000
+Ukubona LLC: So the formal language for that is called graph theory, because those relationships are captured by graphs, and the strength of the relationships are called weights, and there's an actual number. You can assign it from data analysis.
+
+01:39:14.000 --> 01:39:22.000
+Ukubona LLC: Or in statistics, they're just called coefficients. When you get an outcome, which is an objective.
+
+01:39:18.000 --> 01:39:19.000
+S: Mm-hmm.
+
+01:39:22.000 --> 01:39:37.000
+Ukubona LLC: And then you capture all the things before the outcome in the data and you analyze. The analysis yields says, oh, this one is two times as important as that one in determining this outcome. What is the reason? What is the reason why?
+
+01:39:35.000 --> 01:39:37.000
+S: Yeah, yeah, yeah.
+
+01:39:37.000 --> 01:39:45.000
+Ukubona LLC: Ah, uh-huh. So I think we will be ready for that doctoral phase.
+
+01:39:38.000 --> 01:39:40.000
+S: Yeah, yeah, yeah.
+
+01:39:40.000 --> 01:39:46.000
+S: Yeah, we will do that. That's the analytics. Yeah, absolutely.
+
+01:39:45.000 --> 01:39:56.000
+Ukubona LLC: Yes, yes, yes. And I think we can stop here. You know, we haven't done two hours yet, but I think Jump's assistance has allowed us to enrich our vocabulary.
+
+01:39:46.000 --> 01:39:48.000
+S: Okay.
+
+01:39:50.000 --> 01:39:51.000
+S: Yeah.
+
+01:39:50.000 --> 01:39:52.000
+Martin: Okay.
+
+01:39:56.000 --> 01:39:57.000
+Martin: Yeah.
+
+01:39:57.000 --> 01:39:59.000
+S: Yeah, yeah.
+
+01:39:57.000 --> 01:40:04.000
+Ukubona LLC: prepared for sharper questions when we're in Berkeley and after Berkeley.
+
+01:40:02.000 --> 01:40:03.000
+S: Yeah.
+
+01:40:03.000 --> 01:40:19.000
+S: Yeah, absolutely. Even right there in Makeda, the social work department, that you can think about the way the department is organized, who's doing what, and how this plays out in real life in terms of human beings and friends.
+
+01:40:04.000 --> 01:40:05.000
+Ukubona LLC: Uh, I don't…
+
+01:40:05.000 --> 01:40:06.000
+Ukubona LLC: Yes.
+
+01:40:07.000 --> 01:40:10.000
+Ukubona LLC: Or even my carrier, we bring it back to my carrier.
+
+01:40:14.000 --> 01:40:16.000
+Martin: Hmm.
+
+01:40:19.000 --> 01:40:30.000
+Ukubona LLC: And I have some nice case studies if we find time after all of this. Some serious problems that have come out of Rwanda.
+
+01:40:19.000 --> 01:40:22.000
+S: Friends, colleagues, there was, yeah.
+
+01:40:21.000 --> 01:40:23.000
+Martin: I'm…
+
+01:40:30.000 --> 01:40:35.000
+Ukubona LLC: Uh, I… a girl who is 27 years old now, from Rwanda.
+
+01:40:35.000 --> 01:40:42.000
+Ukubona LLC: could have had parents who were born in Burundi, in Congo, in Uganda.
+
+01:40:42.000 --> 01:40:44.000
+Ukubona LLC: Yeah? Because of the…
+
+01:40:45.000 --> 01:40:50.000
+Ukubona LLC: The displacement of their grandparents in the genocide of the 60s.
+
+01:40:49.000 --> 01:40:51.000
+S: Mm-hmm.
+
+01:40:50.000 --> 01:41:06.000
+Ukubona LLC: Yeah, and you can find serious consequences in this 27-year-old girl that are unresolved problems from the '60s up to today. Kagame is there showing off a visit to Rwanda on Arsenal jerseys.
+
+01:41:06.000 --> 01:41:15.000
+Ukubona LLC: And, uh, but it's very critical of anyone who criticizes this government. There's so many neglected consequences. Someone born in Burundi.
+
+01:41:15.000 --> 01:41:25.000
+Ukubona LLC: Then came to fight for the RPF. He was born in Burundi because his parents were displaced in the first genocide. Then fought for the RPF.
+
+01:41:25.000 --> 01:41:36.000
+Ukubona LLC: Then the RPF, after Kagame came through, Department of Defense, Ministry of Defense has targeted people with physical injuries to help them better.
+
+01:41:25.000 --> 01:41:26.000
+Martin: Huh.
+
+01:41:36.000 --> 01:41:43.000
+Ukubona LLC: Uh, from the war. But people with psychological industries neglected, like post-traumatic stress disorder.
+
+01:41:42.000 --> 01:41:43.000
+Martin: Yeah, yeah.
+
+01:41:43.000 --> 01:41:46.000
+Martin: In Africa, you don't…
+
+01:41:43.000 --> 01:41:45.000
+S: Yeah, yeah, please.
+
+01:41:44.000 --> 01:41:55.000
+Ukubona LLC: Then, those people have neglected their children. That's this 27-year-old girl, completely neglected, because the dad is insane, using her words.
+
+01:41:55.000 --> 01:42:11.000
+Ukubona LLC: And they are multi-level. So when we're sophisticated after daddy's doctoral work and after doctoral work, we like to interrogate these things on the ground. And I have one very sharp case study, because this is a public figure I'm actually referring to. She's a 27-year-old Randy's girl.
+
+01:41:55.000 --> 01:41:56.000
+Martin: Good.
+
+01:42:11.000 --> 01:42:17.000
+Ukubona LLC: But when you, and I got this from a podcast, a 3-hour podcast, when you see the layers.
+
+01:42:11.000 --> 01:42:13.000
+Martin: Mm-hmm.
+
+01:42:17.000 --> 01:42:35.000
+Ukubona LLC: of of failed social interventions over the last by social workers, by politicians, by all professions, by psychiatrists, by whatever you can see, the consequences can be really grave, and the compounding getting worse over time, while Kagame.
+
+01:42:25.000 --> 01:42:27.000
+S: Yeah, yeah, yeah, yeah, yeah.
+
+01:42:35.000 --> 01:42:39.000
+Ukubona LLC: He's doing what Americans call putting lipstick on a pig.
+
+01:42:39.000 --> 01:42:48.000
+Ukubona LLC: Uh, making Rwanda looking so beautiful, because this girl, uh, mentioned 64% of, uh, the parliament is women.
+
+01:42:39.000 --> 01:42:40.000
+Martin: Thank you.
+
+01:42:48.000 --> 01:42:53.000
+Ukubona LLC: And people get impressed by that. That's impressing the West, but they're doing nothing.
+
+01:42:48.000 --> 01:42:50.000
+S: Yeah. Okay.
+
+01:42:50.000 --> 01:42:53.000
+Martin: That's good to know.
+
+01:42:53.000 --> 01:42:56.000
+Ukubona LLC: The way they're treating women in Rwanda.
+
+01:42:54.000 --> 01:42:56.000
+Martin: We don't know any of them.
+
+01:42:56.000 --> 01:43:04.000
+S: But, you know, at some point, at some point, at some point, life has got to be simplified, but I think, yes, yes, you are correct.
+
+01:42:56.000 --> 01:42:59.000
+Ukubona LLC: When a woman runs for president.
+
+01:43:03.000 --> 01:43:06.000
+Ukubona LLC: Yeah, yeah. So…
+
+01:43:04.000 --> 01:43:11.000
+S: Yes, at some point, yes. I mean, this is good. This is good. This is good for us. This is good for us.
+
+01:43:06.000 --> 01:43:09.000
+Ukubona LLC: I thought, when were we finished all this?
+
+01:43:09.000 --> 01:43:16.000
+Ukubona LLC: Yeah, yeah, we will do some case studies, and we'll interrogate the music that is, uh, Dr. Oak and other skills.
+
+01:43:11.000 --> 01:43:13.000
+S: Yes.
+
+01:43:11.000 --> 01:43:13.000
+Martin: Do you know?
+
+01:43:16.000 --> 01:43:22.000
+Martin: Be careful when you bring up Rwanda, because Charles is not a…
+
+01:43:16.000 --> 01:43:18.000
+Ukubona LLC: But then.
+
+01:43:20.000 --> 01:43:28.000
+Ukubona LLC: We can make it abstract. We can make it abstract. We can talk of Wakanda. Wakanda.
+
+01:43:27.000 --> 01:43:33.000
+S: I tell you, I tell you.
+
+01:43:33.000 --> 01:43:36.000
+S: Okay, okay, I think we…
+
+01:43:33.000 --> 01:43:39.000
+Martin: Late, I haven't…
+
+01:43:37.000 --> 01:43:42.000
+S: Yeah, thanks, Matt. Jenny has to go, so OK.
+
+01:43:37.000 --> 01:43:40.000
+Ukubona LLC: Cut. I got the cutter.
+
+01:43:41.000 --> 01:43:43.000
+Ukubona LLC: I'm Perry.
+
+01:43:42.000 --> 01:43:46.000
+S: I think we'll end here and we'll talk.
+
+01:43:43.000 --> 01:43:52.000
+Ukubona LLC: I think. Let's we can pause. We can pause for today.
+
+01:43:46.000 --> 01:43:50.000
+S: Yes, yes, absolutely, and have…
+
+01:43:51.000 --> 01:43:54.000
+S: Have a…
+
+01:43:52.000 --> 01:43:55.000
+Ukubona LLC: Got a chance.
+
+01:43:54.000 --> 01:43:56.000
+S: Kind of, kind of take care.
+
+01:43:55.000 --> 01:44:10.000
+Ukubona LLC: This is a different session. We here we decided to become the students.
+
+01:44:10.000 --> 01:44:26.000
+Ukubona LLC: rather than rather than just getting your history. We need clarification. You can even understand the history. Oh, better. Yes, yes, absolutely. Okay. Thank you. Thank you, too. Let me capture.
+
+01:44:27.000 --> 01:44:33.000
+Ukubona LLC: Let me help you. Let me remove this.
+
+01:44:36.000 --> 01:44:44.000
+Ukubona LLC: Hey, yeah, there's a girl that's watching, a 27-year-old girl, Wairanda.
+
+01:44:44.000 --> 01:44:56.000
+Ukubona LLC: She listened to her critique of Rwanda, which was not intended as a goal. She's a celebrity, and she has been intended for other purposes. So what are we doing?
+
+01:44:56.000 --> 01:44:59.000
+Ukubona LLC: He was being interviewed for other purposes. Hey.
+
+01:44:59.000 --> 01:45:14.000
+Ukubona LLC: What emerged was in today's multi-generational theory of institutions earlier than usual. I screech, but reach everybody shorter than usual. I am much richer.
+
+01:45:14.000 --> 01:45:17.000
+Ukubona LLC: Fascinating. Very rich. Yeah.
+
+01:45:17.000 --> 01:45:23.000
+Ukubona LLC: Yeah. Academic.
+
+01:45:23.000 --> 01:45:28.000
+Ukubona LLC: We wanted clarification. That is the way by social work itself.
+
+01:45:29.000 --> 01:45:31.000
+Ukubona LLC: Good morning.
+
+01:45:31.000 --> 01:45:34.000
+Ukubona LLC: I've been moving some message.
+
+01:45:34.000 --> 01:45:41.000
+Ukubona LLC: Where's the Manchester? Where's the Manchester?
+
+01:45:41.000 --> 01:45:53.000
+Ukubona LLC: So we're transitioning to black week. I'm so glad to some clarification. What am I just said that you have to do for? So that's my clarifying question for Charles.
+
+01:45:53.000 --> 01:45:56.000
+Ukubona LLC: Let's clarify the question. They're coming in a bad date.
+
+01:45:56.000 --> 01:46:00.000
+Ukubona LLC: And this is very nice.
+
+01:46:01.000 --> 01:46:16.000
+Ukubona LLC: It's funny. It's funny. It's funny. Yeah. Hey, that's good.
+
+01:46:16.000 --> 01:46:18.000
+Ukubona LLC: Oh, no.
+
+01:46:19.000 --> 01:46:20.000
+Ukubona LLC: Okay.
+
+01:47:05.000 --> 01:47:07.000
+Ukubona LLC: Okay.
+
+01:47:07.000 --> 01:47:08.000
+Ukubona LLC: What have we here?
+
+01:47:12.000 --> 01:47:14.000
+Ukubona LLC: Uh-oh.
+
