@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Oral history</title>
+<!-- (c) 2026 Ukubona LLC. All rights reserved. -->
+<style>
+:root{--bg:#f0f3f2;--panel:#fff;--ink:#16222a;--muted:#55666e;--rule:#8d9ca1;--go:#0e5a61;--goink:#fff;--bad:#a3271f;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f171b;--panel:#152127;--ink:#e2e9ea;--muted:#93a5ab;--rule:#5b7079;--go:#74c4ca;--goink:#0f171b;--bad:#ff9a90;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--ink);font:18px/1.55 Georgia,"Iowan Old Style",Palatino,serif}
+main{width:100%;max-width:400px}h1{font-size:36px;line-height:1.15;margin:0 0 6px}p{margin:0 0 20px;color:var(--muted)}label{display:block}
+input[type=password],input[type=text]{font:20px/1.3 inherit;font-size:20px;width:100%;min-height:54px;padding:10px 14px;margin:6px 0 12px;border:1.5px solid var(--rule);border-radius:8px;background:var(--panel);color:var(--ink)}
+.c{display:flex;gap:10px;align-items:center;min-height:44px;font-size:17px}.c input{width:22px;height:22px;accent-color:var(--go)}
+button{font:inherit;font-weight:700;width:100%;min-height:54px;margin-top:12px;border:0;border-radius:8px;background:var(--go);color:var(--goink);cursor:pointer}button:disabled{opacity:.6}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}#m{min-height:56px;margin:14px 0 0;color:var(--ink)}#m.bad{color:var(--bad)}
+</style>
+</head>
+<body>
+<main>
+<h1>Oral history</h1>
+<p>This is for the family.</p>
+<form id="f"><label for="p">Password</label><input id="p" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+<label class="c"><input id="s" type="checkbox"> Show it</label>
+<label class="c"><input id="r" type="checkbox"> Remember me on this device</label>
+<button id="b">Open</button></form>
+<p id="m" role="status"></p>
+<noscript>This page needs JavaScript.</noscript>
+</main>
+<script>
+(function(){
+var A="https://ukubona-oral-history.onrender.com",K="ukb-oral",$=function(i){return document.getElementById(i)},s=null,h=location.hash;
+function put(v){try{v?localStorage.setItem(K,v):localStorage.removeItem(K)}catch(e){}}
+function say(t,bad){$("m").textContent=t;$("m").className=bad?"bad":""}
+function open(q,keep){
+$("b").disabled=true;say("Opening…");var w=setTimeout(function(){say("Waking it up. This can take a minute.")},4000);
+fetch(A+"/open",{method:"POST",body:JSON.stringify(q)}).then(function(r){
+if(r.status==403){if(q.t)put();throw q.t?"Please type the password again.":"That isn’t it. Try again."}
+if(r.status==429)throw"Too many tries. Wait ten minutes.";
+if(!r.ok)throw"";
+if(keep)put(r.headers.get("X-Pass"));
+return r.text()}).then(function(t){clearTimeout(w);
+var d=document;d.open();d.write(t);d.close();
+var e=h.length>1&&d.getElementById(h.slice(1));if(e){for(var x=e;x;x=x.parentElement)if(x.tagName=="DETAILS")x.open=true;e.scrollIntoView();scrollBy(0,-70)}
+if(keep){var b=d.createElement("button");b.textContent="Forget me on this device";b.style.cssText="display:block;margin:0 auto 40px;padding:10px 18px;font:inherit;background:none;color:inherit;border:1px solid;border-radius:8px;cursor:pointer";b.onclick=function(){put();location.reload()};d.body.appendChild(b)}
+}).catch(function(e){clearTimeout(w);$("b").disabled=false;say(typeof e=="string"&&e||"It didn’t answer. Wait a moment and try again.",true);$("p").select()})}
+$("s").onchange=function(){$("p").type=this.checked?"text":"password"};
+$("f").onsubmit=function(e){e.preventDefault();open({p:$("p").value},$("r").checked)};
+try{s=localStorage.getItem(K)}catch(e){}
+if(s){$("r").checked=true;open({t:s},true)}else fetch(A+"/health").catch(function(){});
+})();
+</script>
+</body>
+</html>
